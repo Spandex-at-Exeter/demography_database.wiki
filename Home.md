@@ -1,12 +1,12 @@
 # Welcome to the Demography Database wiki
 
-This wiki is intended to serve as a developers guide to describe the Flask app, how it work and how to build and extend it.
+This wiki is intended to serve as a developers guide to describe the Flask app, how it works and how to extend it.
 
 ##What is the Demography Database?
 
 This project is...
 
-## Pages to make (Simon's ideas)
+## Contents
 
 * Introductory reading and resources
 
