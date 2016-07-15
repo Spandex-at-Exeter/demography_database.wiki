@@ -8,17 +8,17 @@ This project is...
 
 ## Pages to make (Simon's ideas)
 
-* > Introductory reading and resources
+* Introductory reading and resources
 
 ###How it works
-* > Flask File structure and components
-* > WTF forms
-* > mySQL
+* Flask File structure and components
+* WTF forms
+* mySQL
 
 ###Actions
-* > What to do if it all goes wrong (a way to roll back?)
+* What to do if it all goes wrong (a way to roll back?)
 
 ###Developing
-* > How to set up a local development server
-* > How to create a new page
-* > How to make things that access the SQL side of things
+* How to set up a local development server
+* How to create a new page
+* How to make things that access the SQL side of things
