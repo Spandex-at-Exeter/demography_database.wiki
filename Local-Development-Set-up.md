@@ -34,16 +34,16 @@ pip install -r requirements\common.txt.
 > NOTE: If you get an error about being unable to construct wheels for MarkupSafe and SQLalchemy then you must download the wheels manually from these links;
 > * [SQLAlchemy-1.0.14-cp27-cp27m-win32.whl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#sqlalchemy)
 > * [MarkupSafe-0.23-cp27-none-win32.whl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#markupsafe)
-
-Then install them (from within the virtual environment)
-```
-pip install SQLAlchemy-1.0.14-cp27-cp27m-win32.whl
-pip install MarkupSafe-0.23-cp27-none-win32.whl
-```
-Also change the requirements in requirements\common.txt to match the download the installed wheels
-* SQLAlchemy==1.0.14
-* MarkupSafe==0.23
-Now rerun the code to install requirements and it should all be shiny.
+>
+> Then install them (from within the virtual environment)
+> ```
+> pip install SQLAlchemy-1.0.14-cp27-cp27m-win32.whl
+> pip install MarkupSafe-0.23-cp27-none-win32.whl
+> ```
+> Also change the requirements in requirements\common.txt to match the download the installed wheels
+> * SQLAlchemy==1.0.14
+> * MarkupSafe==0.23
+> Now rerun the code to install requirements and it should all be shiny and fab.
 
 4. install mysql
 5. install my php
