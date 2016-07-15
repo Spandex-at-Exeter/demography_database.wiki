@@ -7,17 +7,14 @@
 ## Setting up Python and virtualenv
 1. [Download and install Python 2.7](https://www.python.org/downloads/)
 2. Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
-3. Install setuptools by downloading a script called ez_setup.py from [here](https://bootstrap.pypa.io/ez_setup.py) (save it locally then navigate to the directory where you saved in and run the script, for example I saved in the Python27 directory:
+3. Install setuptools by downloading a script called ez_setup.py from [here](https://bootstrap.pypa.io/ez_setup.py) (save it locally then navigate to the directory where you saved in and run the script then install virtualenv.
 ```
 cd C:\Python27
 python ez_setup.py
-```
-4. Install virtualenv
-```
 easy_install virtualenv
 ```
 
-## Setting up the server
+## Setting up the virtual environment
 
 1. Get repository from Github by either downloading it as a zip, using Github desktop or through git on the command line.
 2. In command prompt navigate into the directory, create virtual environment and start the virtual environment:
@@ -45,19 +42,28 @@ pip install -r requirements\common.txt.
 > * MarkupSafe==0.23
 > Now rerun the code to install requirements and it should all be shiny and fab.
 
-4. install mysql
-5. install my php
-6. install phpmyadmin (use appserv)
-7. create user in phpmyadmin called demog_compadre, tick boxes for create database and grand permissions
-8. in python:
-python migrate.py db migrate
-python migrate.py db migrate
-python migrate.py db migrate
-9. make sure that in manage.py the file name for importing the csv correlates with the code (currently compadreflat3)
+## Setting up the SQL database
+
+4. Install mySQL
+5. Install my php
+6. Install phpmyadmin
+7. Create user in phpmyadmin called demog_compadre, tick boxes for create database and grand permissions
+
+## Make the Flask app talk to the SQL database
+8. In command line:
+```
+python manage.py db migrate
+python manage.py db upgrade
+python manage.py db migrate
+```
+9. make sure that in the manage.py file importing the csv correlates with the code (currently compadreflat3)
+
 10. python manage.py csv_migrate
+
 11. python manage.py shell
 >>> Role.insert_roles
-12. Go onto the local host 5000 thing and make a user
+
+12. Go into the Flask app
 13. Go onto phpmyadmin
 Role = 2
 Confirmed = 1
