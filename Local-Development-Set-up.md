@@ -1,4 +1,4 @@
-# Guide to setting up a local development server (in Windows)
+# Guide to setting up a local development server (Windows)
 
 ## Requirements:
 * Python with Pip
@@ -12,12 +12,12 @@
 
 ## Setting up the server
 
-1. Get repository from github by either downloading it as a zip, using Github desktop or through git on the command line
+1. Get repository from Github by either downloading it as a zip, using Github desktop or through git on the command line.
 2. In command prompt navigate into the directory, create virtual environment, (if required: choose Python2.7 to run within the virtual environment) and start the virtual environment:
 ```
-cd C:\Users\Simon\Documents\GitHub\demography_database
+cd C:\Users\Simon\Documents\GitHub\demography_database-master
 virtualenv venv
-virtualenv -p C:\Python27
+virtualenv -p C:\Python27 venv
 venv\Scripts\activate
 ```
 3. Use pip to install the common requirements:
