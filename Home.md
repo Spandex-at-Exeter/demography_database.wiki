@@ -1,6 +1,5 @@
-This
+# Welcome to the Demography Database wiki
 
-hello hello i am simon
+This wiki is intended to serve as a developers guide to describe the Flask app, how it work and how to build and extend it.
 
 
-This is a test
