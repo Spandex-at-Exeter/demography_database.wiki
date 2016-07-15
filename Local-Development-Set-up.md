@@ -5,17 +5,26 @@
 * Appserv (Apache, php, phpMyAdmin, mySQL)
 
 ##Setting up python and Pip
-1. Download and install python
+1. [Download and install Python 2.7](https://www.python.org/downloads/)
+2. Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
+3. install pip
 
 
 ## Setting up the server
 
-1. Get repository from git
-2. In command prompt navigate into the directory eg.
+1. Get repository from github by either downloading it as a zip, using Github desktop or through git on the command line
+2. In command prompt navigate into the directory, create virtual environment, (if required: choose Python2.7 to run within the virtual environment) and start the virtual environment:
 ```
 cd C:\Users\Simon\Documents\GitHub\demography_database
+virtualenv venv
+virtualenv -p C:\Python27
+venv\Scripts\activate
 ```
-3. use pip to install all the common requirements
+3. Use pip to install the common requirements:
+```
+pip install -r requirements\common.txt.
+```
+
 4. install mysql
 5. install my php
 6. install phpmyadmin (use appserv)
