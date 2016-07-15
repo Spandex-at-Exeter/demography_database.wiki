@@ -4,20 +4,29 @@
 * Python with Pip
 * Appserv (Apache, php, phpMyAdmin, mySQL)
 
-##Setting up python and Pip
+## Setting up Python and virtualenv
 1. [Download and install Python 2.7](https://www.python.org/downloads/)
 2. Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
+3. Install setuptools by downloading a script called ez_setup.py from [here](https://bootstrap.pypa.io/ez_setup.py) (save it locally then navigate to the directory where you saved in and run the script, for example I saved in the Python27 directory:
+```
+cd C:\Python27
+python ez_setup.py
+```
+3. Install virtualenv
+```
+easy_install virtualenv
+```
 3. install pip
 
 
 ## Setting up the server
 
 1. Get repository from Github by either downloading it as a zip, using Github desktop or through git on the command line.
-2. In command prompt navigate into the directory, create virtual environment, (if required: choose Python2.7 to run within the virtual environment) and start the virtual environment:
+2. In command prompt navigate into the directory, create virtual environment and start the virtual environment:
 ```
 cd C:\Users\Simon\Documents\GitHub\demography_database-master
 virtualenv venv
-virtualenv -p C:\Python27 venv
+
 venv\Scripts\activate
 ```
 3. Use pip to install the common requirements:
