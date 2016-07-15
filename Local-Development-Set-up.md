@@ -1,7 +1,7 @@
 # Guide to setting up a local development server (Windows)
 
 ## Requirements:
-* Python with Pip
+* Python 2.7
 * Appserv (Apache, php, phpMyAdmin, mySQL)
 
 ## Setting up Python and virtualenv
@@ -12,12 +12,10 @@
 cd C:\Python27
 python ez_setup.py
 ```
-3. Install virtualenv
+4. Install virtualenv
 ```
 easy_install virtualenv
 ```
-3. install pip
-
 
 ## Setting up the server
 
@@ -26,7 +24,6 @@ easy_install virtualenv
 ```
 cd C:\Users\Simon\Documents\GitHub\demography_database-master
 virtualenv venv
-
 venv\Scripts\activate
 ```
 3. Use pip to install the common requirements:
