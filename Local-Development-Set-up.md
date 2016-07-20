@@ -2,7 +2,11 @@
 
 ## Requirements:
 * Python 2.7
-* Appserv (Apache, php, phpMyAdmin, mySQL)
+* Apache
+* php
+* phpMyAdmin
+* mySQL
+* Apache, php, phpMyAdmin and mySQL can all set up in windows using [AppServ](https://www.appservnetwork.com/en/)
 
 ## Setting up Python and virtualenv
 1. [Download and install Python 2.7](https://www.python.org/downloads/)
