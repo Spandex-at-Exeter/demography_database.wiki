@@ -64,7 +64,8 @@ pip install -r requirements\common.txt.
 ![create_database](http://i.imgur.com/nx87k15.png)
 
 ## Make the Flask app talk to the SQL database
-1. Change the config.py file so that the flask app connects to the mySQL database, changing 'password' to the password you set when creating the mySQL database.
+
+Change the config.py file so that the flask app connects to the mySQL database, changing 'password' to the password you set when creating the mySQL database.
 ```
 class DevelopmentConfig(Config):
     DEBUG = True
@@ -72,27 +73,27 @@ class DevelopmentConfig(Config):
         'mysql://demog_compadre:password@localhost/demog_compadre'
 ```
 
-2. In the console run these scripts:
+In the console run these scripts:
 ```
 python manage.py db migrate
 python manage.py db upgrade
 python manage.py db migrate
 ```
-3. Edit the manage.py file so that it loads the correct file to import then run script to import the CSV
+Edit the manage.py file so that it loads the correct file to import then run script to import the CSV
 ```
 input_file = UnicodeDictReader(open("app/compadre/compadreFlat3.csv", "rU"))
 ```
-4. In the console run this script
+In the console run this script
 ```
 python manage.py csv_migrate
 ```
-5. In the python manage.py shell
+In the python manage.py shell
 ```
 >>> Role.insert_roles
 ```
 
-6. Go into the Flask app web page and create a user on the website
-7. Go onto phpMyAdmin and for the account you have just created change these variables
+Go into the Flask app web page and create a user on the website
+Go onto phpMyAdmin and for the account you have just created change these variables
 Role = 2 (to make the account an administrator)
 Confirmed = 1 (to act as if you have confirmed your email address whilst the server does not currently send out confirmations emails)
 
