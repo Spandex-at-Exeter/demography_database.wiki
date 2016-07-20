@@ -8,7 +8,7 @@
 * mySQL
 > Apache, php, phpMyAdmin and mySQL can all set up in Windows using [AppServ](https://www.appservnetwork.com/en/)
 
-## Setting up Python and virtualenv in **Windows**
+## Setting up Python and virtualenv in Windows
 1. [Download and install Python 2.7](https://www.python.org/downloads/)
 2. Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
 3. Install setuptools by downloading a script called ez_setup.py from [here](https://bootstrap.pypa.io/ez_setup.py) (save it locally then navigate to the directory where you saved in and run the script then install virtualenv.
@@ -18,11 +18,11 @@ python ez_setup.py
 easy_install virtualenv
 ```
 
-## Setting up Python and virtualenv in **Unix**
+## Setting up Python and virtualenv in Unix
 1. [Download and install Python 2.7](https://www.python.org/downloads/)
 
 
-## Setting up the virtual environment in **Windows**
+## Setting up the virtual environment in Windows
 
 1. Get repository from Github by either downloading it as a zip, using Github desktop or through git on the command line.
 2. In command prompt navigate into the directory, create virtual environment and start the virtual environment:
@@ -50,17 +50,25 @@ pip install -r requirements\common.txt.
 > * MarkupSafe==0.23
 > Now rerun the code to install requirements and it should all be ok. However I am still getting error later in set-up due to SQLAlchemy.
 
-## Setting up the virtual environment in **Unix**
+## Setting up the virtual environment in Unix
 
 ## Setting up the SQL database
 
-4. Install mySQL, php and phpMyAdmin
-5. Run all of the above on a local apache server
-7. In phpMyAdmin go to _'User Accounts'_, click _'Add user account'_
+1. Install mySQL, php and phpMyAdmin
+2. Run all of the above on a local apache server
+3. In phpMyAdmin go to _'User Accounts'_, click _'Add user account'_
 
 ![create_database](http://i.imgur.com/nx87k15.png)
 
 ## Make the Flask app talk to the SQL database
+1. Change the config.py file so that the flask app connects to the mySQL database, changing 'password' to the password you set when creating the mySQL database.
+```
+class DevelopmentConfig(Config):
+    DEBUG = True
+    SQLALCHEMY_DATABASE_URI = os.environ.get('DEV_DATABASE_URL') or \
+        'mysql://demog_compadre:password@localhost/demog_compadre'
+```
+
 8. In command line:
 ```
 python manage.py db migrate
