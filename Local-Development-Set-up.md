@@ -1,4 +1,4 @@
-# Guide to setting up a local development server (Windows)
+# Guide to setting up a local development server in Windows or Unix (Mac/linux)
 
 ## Requirements:
 * Python 2.7
@@ -6,9 +6,9 @@
 * php
 * phpMyAdmin
 * mySQL
-* Apache, php, phpMyAdmin and mySQL can all set up in windows using [AppServ](https://www.appservnetwork.com/en/)
+> Apache, php, phpMyAdmin and mySQL can all set up in Windows using [AppServ](https://www.appservnetwork.com/en/)
 
-## Setting up Python and virtualenv
+## Setting up Python and virtualenv in **Windows**
 1. [Download and install Python 2.7](https://www.python.org/downloads/)
 2. Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
 3. Install setuptools by downloading a script called ez_setup.py from [here](https://bootstrap.pypa.io/ez_setup.py) (save it locally then navigate to the directory where you saved in and run the script then install virtualenv.
@@ -18,7 +18,11 @@ python ez_setup.py
 easy_install virtualenv
 ```
 
-## Setting up the virtual environment
+## Setting up Python and virtualenv in **Unix**
+1. [Download and install Python 2.7](https://www.python.org/downloads/)
+
+
+## Setting up the virtual environment in **Windows**
 
 1. Get repository from Github by either downloading it as a zip, using Github desktop or through git on the command line.
 2. In command prompt navigate into the directory, create virtual environment and start the virtual environment:
@@ -46,12 +50,15 @@ pip install -r requirements\common.txt.
 > * MarkupSafe==0.23
 > Now rerun the code to install requirements and it should all be ok. However I am still getting error later in set-up due to SQLAlchemy.
 
+## Setting up the virtual environment in **Unix**
+
 ## Setting up the SQL database
 
-4. Install mySQL
-5. Install my php
-6. Install phpmyadmin
-7. Create user in phpmyadmin called demog_compadre, tick boxes for create database and grand permissions
+4. Install mySQL, php and phpMyAdmin
+5. Run all of the above on a local apache server
+7. In phpMyAdmin go to _'User Accounts'_, click _'Add user account'_
+
+![create_database](http://i.imgur.com/nx87k15.png)
 
 ## Make the Flask app talk to the SQL database
 8. In command line:
