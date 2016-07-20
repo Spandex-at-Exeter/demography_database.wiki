@@ -40,7 +40,7 @@ pip install -r requirements\common.txt.
 > Also change the requirements in requirements\common.txt to match the download the installed wheels
 > * SQLAlchemy==1.0.14
 > * MarkupSafe==0.23
-> Now rerun the code to install requirements and it should all be shiny and fab.
+> Now rerun the code to install requirements and it should all be ok. However I am still getting error later in set-up due to SQLAlchemy.
 
 ## Setting up the SQL database
 
