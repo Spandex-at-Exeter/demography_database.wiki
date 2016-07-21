@@ -71,3 +71,4 @@ Or how about rendering it as a table:
     </table>
 {% endblock %}
 ```
+![](http://i.imgur.com/QsJQADG.png)
