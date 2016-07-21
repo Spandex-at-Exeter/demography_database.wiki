@@ -133,6 +133,7 @@ python manage.py db migrate
 ```
 input_file = UnicodeDictReader(open("app/compadre/compadreFlat3.csv", "rU"))
 ```
+* Currently you have to comment out some lines that refer to versions... (to be fixed)
 * In the console run this script:
 ```
 python manage.py csv_migrate
@@ -141,10 +142,14 @@ python manage.py csv_migrate
 ```
 >>> Role.insert_roles
 ```
+* Launch the app with:
+```
+python manage.py runserver
+```
+* Go into the Flask app web page (the terminal will state the address the server is running on eg. http://127.0.0.1:5000/) and create a user on the website.
 
-Go into the Flask app web page and create a user on the website
-Go onto phpMyAdmin and for the account you have just created change these variables
+* Go onto phpMyAdmin and for the account you have just created change these variables
 Role = 2 (to make the account an administrator)
 Confirmed = 1 (to act as if you have confirmed your email address whilst the server does not currently send out confirmations emails)
 
-et voila! You should be done and ready to develop!
+et voila!
