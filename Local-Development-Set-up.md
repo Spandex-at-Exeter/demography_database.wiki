@@ -89,7 +89,7 @@ git clone https://github.com/sargentfrancesca/demography_database
 sudo apt-get install python-pip
 sudo pip install virtualenv
 ```
-Navigate to the directory, create the virtual environment, activate it and download all required module:
+Navigate to the directory, create the virtual environment, activate it and download all required modules:
 ```
 cd demography_database
 virtualenv venv
@@ -100,6 +100,7 @@ pip install -r requirements/common.txt
 ## Setting up the SQL database ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
 
 * Install mySQL, php and phpMyAdmin + local apache server, known in linux speak as a LAMP stack, full ubuntu tutorial [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04) and phpMyAdmin [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04) or if on windows use [AppServ](https://www.appservnetwork.com/en/).
+* Log into phpMyadmin from http://localhost/phpmyadmin/ with username = root and password as created in set-up.
 * In phpMyAdmin go to _'User Accounts'_, click _'Add user account'_
 * Fill in the fields as shown below:
 
@@ -114,12 +115,16 @@ class DevelopmentConfig(Config):
     SQLALCHEMY_DATABASE_URI = os.environ.get('DEV_DATABASE_URL') or \
         'mysql://demog_compadre:password@localhost/demog_compadre'
 ```
-
 * In the console run these scripts:
 ```
 python manage.py db migrate
 python manage.py db upgrade
 python manage.py db migrate
+```
+* If you get 'ImportError: No module named MySQLdb' you need to add MySQL-python==1.2.5 to the requirements (common.txt), run the following scripts:
+```
+sudo apt-get install libmysqlclient-dev
+pip install -r requirements/common.txt
 ```
 * Edit the manage.py file so that it loads the correct file to import then run script to import the CSV:
 ```
