@@ -156,7 +156,7 @@ python manage.py runserver
 * Go into the Flask app web page (the terminal will state the address the server is running on eg. http://127.0.0.1:5000/) and create a user on the website.
 
 * Go onto phpMyAdmin and for the account you have just created change these variables
-Role = 2 (to make the account an administrator)
-Confirmed = 1 (to act as if you have confirmed your email address whilst the server does not currently send out confirmations emails)
+ * Role = 2 (to make the account an administrator)
+ * Confirmed = 1 (to act as if you have confirmed your email address whilst the server does not currently send out confirmations emails)
 
-et voila!
+Now the database is up and running!
