@@ -138,6 +138,9 @@ input_file = UnicodeDictReader(open("app/compadre/compadreFlat3.csv", "rU"))
 ```
 python manage.py csv_migrate
 ```
+
+## Running the server and creating an account ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg)
+
 * Launch into the python manage.py shell with:
 ```
 python manage.py shell
