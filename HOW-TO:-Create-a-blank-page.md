@@ -26,8 +26,6 @@ Open views.py and add a new route specifying the URL of the new page and any met
 @main.route('/page_url/')
 # @login_required
 def page_function():
-    species = Species.query.all()
-
     return render_template('page_template_file.html')
 ```
 
