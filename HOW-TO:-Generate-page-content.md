@@ -70,6 +70,4 @@ Or how about rendering it as a table:
     </table>
 {% endblock %}
 ```
-
-## Pages from dynamic URL generation
  
