@@ -12,9 +12,9 @@ How to set up a local copy of the website and database from scratch.
 > Apache, php, phpMyAdmin and mySQL can all set up in Windows using [AppServ](https://www.appservnetwork.com/en/)
 
 ## Setting up Python and virtualenv in Windows
-1. [Download and install Python 2.7](https://www.python.org/downloads/)
-2. Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
-3. Install setuptools by downloading a script called ez_setup.py from [here](https://bootstrap.pypa.io/ez_setup.py) (save it locally then navigate to the directory where you saved in and run the script then install virtualenv.)
+* [Download and install Python 2.7](https://www.python.org/downloads/)
+* Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
+* Install setuptools by downloading a script called ez_setup.py from [here](https://bootstrap.pypa.io/ez_setup.py) (save it locally then navigate to the directory where you saved in and run the script then install virtualenv.)
 ```
 cd C:\Python27
 python ez_setup.py
@@ -22,19 +22,39 @@ easy_install virtualenv
 ```
 
 ## Setting up Python and virtualenv in Unix
-1. [Download and install Python 2.7](https://www.python.org/downloads/)
 
+* Install  dependencies:
+```
+sudo apt-get install build-essential checkinstall
+sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev
+```
+* Then download using the following command:
+```
+cd ~/Downloads/
+wget http://python.org/ftp/python/2.7.5/Python-2.7.5.tgz
+```
+* Extract and go to the dirctory:
+```
+tar -xvf Python-2.7.5.tgz
+cd Python-2.7.5
+```
+* Install:
+```
+./configure
+make
+sudo checkinstall
+```
 
 ## Setting up the virtual environment in Windows
 
-1. Get repository from Github by either downloading it as a zip, using Github desktop or through git on the command line.
-2. In command prompt navigate into the directory, create virtual environment and start the virtual environment:
+* Get repository from Github by either downloading it as a zip, using Github desktop or through git on the command line.
+* In command prompt navigate into the directory, create virtual environment and start the virtual environment:
 ```
 cd C:\Users\Simon\Documents\GitHub\demography_database-master
 virtualenv venv
 venv\Scripts\activate
 ```
-3. Use pip to install the common requirements:
+* Use pip to install the common requirements:
 ```
 pip install -r requirements\common.txt.
 ```
@@ -57,15 +77,14 @@ pip install -r requirements\common.txt.
 
 ## Setting up the SQL database
 
-1. Install mySQL, php and phpMyAdmin
-2. Run all of the above on a local apache server
-3. In phpMyAdmin go to _'User Accounts'_, click _'Add user account'_
+* Install mySQL, php and phpMyAdmin + local apache server, known in linux speak as a LAMP stack, full ubuntu tutorial [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04) and phpMyAdmin [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04).
+* In phpMyAdmin go to _'User Accounts'_, click _'Add user account'_
 
 ![create_database](http://i.imgur.com/nx87k15.png)
 
 ## Make the Flask app talk to the SQL database
 
-Change the config.py file so that the flask app connects to the mySQL database, changing 'password' to the password you set when creating the mySQL database.
+* Change the config.py file so that the flask app connects to the mySQL database, changing 'password' to the password you set when creating the mySQL database.
 ```
 class DevelopmentConfig(Config):
     DEBUG = True
@@ -73,21 +92,21 @@ class DevelopmentConfig(Config):
         'mysql://demog_compadre:password@localhost/demog_compadre'
 ```
 
-In the console run these scripts:
+* In the console run these scripts:
 ```
 python manage.py db migrate
 python manage.py db upgrade
 python manage.py db migrate
 ```
-Edit the manage.py file so that it loads the correct file to import then run script to import the CSV
+* Edit the manage.py file so that it loads the correct file to import then run script to import the CSV:
 ```
 input_file = UnicodeDictReader(open("app/compadre/compadreFlat3.csv", "rU"))
 ```
-In the console run this script
+* In the console run this script:
 ```
 python manage.py csv_migrate
 ```
-In the python manage.py shell
+* In the python manage.py shell:
 ```
 >>> Role.insert_roles
 ```
