@@ -48,7 +48,7 @@ Which would generate a page_content block looking something like this:
 ![](http://i.imgur.com/wjojYqs.png)
 
 Or how about rendering it as a table:
-'''
+```
 {% block page_content %}
     <table style="width:100%">
         <tr>
