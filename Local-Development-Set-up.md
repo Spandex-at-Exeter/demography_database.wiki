@@ -138,11 +138,15 @@ input_file = UnicodeDictReader(open("app/compadre/compadreFlat3.csv", "rU"))
 ```
 python manage.py csv_migrate
 ```
-* In the python manage.py shell:
+* Launch into the python manage.py shell with:
+```
+python manage.py shell
+```
+* You know you are in the python shell because of the triple chevron, run this code:
 ```
 >>> Role.insert_roles
 ```
-* Launch the app with:
+* Now you can launch the app with:
 ```
 python manage.py runserver
 ```
