@@ -121,11 +121,13 @@ python manage.py db migrate
 python manage.py db upgrade
 python manage.py db migrate
 ```
-> NOTE: If you get 'ImportError: No module named MySQLdb you need to add MySQL-python==1.2.5 to the requirements (common.txt), run the following scripts:
+> NOTE: If you get _ImportError: No module named MySQLdb_ you need to add MySQL-python==1.2.5 to the requirements (common.txt), run the following scripts:
 > ```
 > sudo apt-get install libmysqlclient-dev
 > pip install -r requirements/common.txt
 > ```
+> NOTE: if you get _OSError: [Errno 2] No such file or directory: 'migrations/versions'_ you need to create an empty folder called 'versions' in the migrations folder.
+
 
 * Edit the manage.py file so that it loads the correct file to import then run script to import the CSV:
 ```
