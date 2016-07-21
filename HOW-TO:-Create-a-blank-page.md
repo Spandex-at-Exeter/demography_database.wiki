@@ -31,7 +31,6 @@ def page_function():
 
     return render_template('page_template_file.html')
 ```
-*
 
 ## Create a link to the newly created page on another template, for example:
 ```
