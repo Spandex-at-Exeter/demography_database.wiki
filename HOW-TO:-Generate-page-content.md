@@ -50,8 +50,6 @@ Which would generate a page_content block looking something like this:
 Or how about rendering it as a table:
 '''
 {% block page_content %}
-    <h1>Species in Compadre DB</h1>
-    
     <table style="width:100%">
         <tr>
             <th>Species Name</th>
