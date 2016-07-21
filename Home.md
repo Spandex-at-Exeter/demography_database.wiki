@@ -1,3 +1,4 @@
+![](http://i.imgur.com/h50k8YG.png)
 # Welcome to the Demography Database wiki
 
 This wiki is intended to serve as a developers guide to describe the Flask app, how it works and how to extend it.
