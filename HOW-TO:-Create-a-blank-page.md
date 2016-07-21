@@ -10,14 +10,8 @@ Create a .html file, for example:
 {% block title %}Demography Database{% endblock %}
 
 {% block page_content %}
-<div class="page-header">
-    <h1>Species in Compadre DB</h1>
 
-    {% for s in species %}
-        <p>{{ s.species_accepted }}</p>
-
-    {% endfor %}
-</div>
+Insert your content here
 
 {% endblock %}
 
@@ -30,16 +24,17 @@ Create a .html file, for example:
 ## Add it to the app route
 Open views.py and add a new route specifying the URL of the new page and any methods
 ```
-@main.route('/species-table/')
+@main.route('/page_url/')
 # @login_required
-def species_table():
+def page_function():
     species = Species.query.all()
 
-    return render_template('species_table.html', species=species)
+    return render_template('page_template_file.html')
 ```
+*
 
 ## Create a link to the newly created page on another template, for example:
 ```
-<a href="{{ url_for('api.home') }}">API</a>
+<a href="{{ url_for('page_function') }}">Link text</a>
 ```
 
