@@ -47,5 +47,31 @@ We could then get it to do a nested loop and iterate through taxonomic informati
 Which would generate a page_content block looking something like this:
 ![](http://i.imgur.com/wjojYqs.png)
 
+Or how about rendering it as a table:
+'''
+{% block page_content %}
+    <h1>Species in Compadre DB</h1>
+    
+    <table style="width:100%">
+        <tr>
+            <th>Species Name</th>
+            <th>Genus</th>
+            <th>Family</th>        
+        </tr>
+    {% for s in species %}
+        {% for taxonomy in s.taxonomies %}
+        <tr>
+            <td><em>{{ s.species_accepted }}</em></td>
+
+             <td>{{ taxonomy.genus }}</td>
+             <td>{{ taxonomy.family }}</td>
+        </tr>
+        {% endfor %}
+
+    {% endfor %}
+    </table>
+{% endblock %}
+```
+
 ## Pages from dynamic URL generation
  
