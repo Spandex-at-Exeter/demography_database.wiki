@@ -1,4 +1,3 @@
-# HOW TO: Create a new page hosted on the Flask app.
 ## Create a new template for your page
 
 Create a .html file, for example:
