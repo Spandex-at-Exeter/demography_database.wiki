@@ -11,7 +11,7 @@ How to set up a local copy of the website and database from scratch.
 
 > Apache, php, phpMyAdmin and mySQL can all set up in Windows using [AppServ](https://www.appservnetwork.com/en/)
 
-## Setting up Python and virtualenv in Windows
+## Setting up Python and virtualenv in Windows ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg)
 * [Download and install Python 2.7](https://www.python.org/downloads/)
 * Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
 * Install setuptools by downloading a script called ez_setup.py from [here](https://bootstrap.pypa.io/ez_setup.py) (save it locally then navigate to the directory where you saved in and run the script then install virtualenv.)
@@ -21,7 +21,7 @@ python ez_setup.py
 easy_install virtualenv
 ```
 
-## Setting up Python and virtualenv in Unix
+## Setting up Python and virtualenv in Unix ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg)
 
 * Install  dependencies:
 ```
@@ -45,7 +45,7 @@ make
 sudo checkinstall
 ```
 
-## Setting up the virtual environment in Windows
+## Setting up the virtual environment in Windows ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg)
 
 * Get repository from Github by either downloading it as a zip, using Github desktop or through git on the command line.
 * In command prompt navigate into the directory, create virtual environment and start the virtual environment:
@@ -73,16 +73,17 @@ pip install -r requirements\common.txt.
 > * MarkupSafe==0.23
 > Now rerun the code to install requirements and it should all be ok. However I am still getting error later in set-up due to SQLAlchemy.
 
-## Setting up the virtual environment in Unix
+## Setting up the virtual environment in Unix ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg)
 
-## Setting up the SQL database
+## Setting up the SQL database ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
 
-* Install mySQL, php and phpMyAdmin + local apache server, known in linux speak as a LAMP stack, full ubuntu tutorial [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04) and phpMyAdmin [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04).
+* Install mySQL, php and phpMyAdmin + local apache server, known in linux speak as a LAMP stack, full ubuntu tutorial [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04) and phpMyAdmin [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04) or if on windows use [AppServ](https://www.appservnetwork.com/en/).
 * In phpMyAdmin go to _'User Accounts'_, click _'Add user account'_
+* Fill in the fields as shown below:
 
 ![create_database](http://i.imgur.com/nx87k15.png)
 
-## Make the Flask app talk to the SQL database
+## Make the Flask app talk to the SQL database ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
 
 * Change the config.py file so that the flask app connects to the mySQL database, changing 'password' to the password you set when creating the mySQL database.
 ```
