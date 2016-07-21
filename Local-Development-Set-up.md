@@ -121,11 +121,12 @@ python manage.py db migrate
 python manage.py db upgrade
 python manage.py db migrate
 ```
-* If you get 'ImportError: No module named MySQLdb' you need to add MySQL-python==1.2.5 to the requirements (common.txt), run the following scripts:
-```
-sudo apt-get install libmysqlclient-dev
-pip install -r requirements/common.txt
-```
+> NOTE: If you get 'ImportError: No module named MySQLdb you need to add MySQL-python==1.2.5 to the requirements (common.txt), run the following scripts:
+> ```
+> sudo apt-get install libmysqlclient-dev
+> pip install -r requirements/common.txt
+> ```
+
 * Edit the manage.py file so that it loads the correct file to import then run script to import the CSV:
 ```
 input_file = UnicodeDictReader(open("app/compadre/compadreFlat3.csv", "rU"))
