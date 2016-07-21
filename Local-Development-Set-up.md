@@ -75,6 +75,28 @@ pip install -r requirements\common.txt.
 
 ## Setting up the virtual environment in Unix ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg)
 
+* Install git:
+```
+sudo apt-get update
+sudo apt-get install git
+```
+* Clone repository:
+```
+git clone https://github.com/sargentfrancesca/demography_database
+```
+* Install pip (on ubuntu 16.04 it says it is not most recent version however a check with 'pip --version' shows that it the most recent, a known [error](https://github.com/pypa/pip/issues/3776)) and virtualenv:
+```
+sudo apt-get install python-pip
+sudo pip install virtualenv
+```
+Navigate to the directory, create the virtual environment, activate it and download all required module:
+```
+cd demography_database
+virtualenv venv
+source venv/bin/activate
+pip install -r requirements/common.txt
+```
+
 ## Setting up the SQL database ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
 
 * Install mySQL, php and phpMyAdmin + local apache server, known in linux speak as a LAMP stack, full ubuntu tutorial [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04) and phpMyAdmin [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04) or if on windows use [AppServ](https://www.appservnetwork.com/en/).
