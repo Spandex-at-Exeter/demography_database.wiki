@@ -13,21 +13,21 @@ The project uses:
 
 ##What is the Demography Database?
 
-This project is...
+This project is a web application allowing interactive access to the COMPADRE & COMPADRE matrix population databases.
 
-## Contents
+# Contents of this wiki
 
-* Introductory reading and resources
-
-###How it works
-* Flask File structure and components
-* WTF forms
+##How it works
+* Flask app file structure and components
+* WTF-forms
 * mySQL
 
-###Actions
-* What to do if it all goes wrong (a way to roll back?)
-
-###Developing
+##Development guides
 * How to set up a local development server
-* How to create a new page
-* How to make things that access the SQL side of things
+* How to create and route a blank page
+* How to make page content
+* How to make forms
+
+## Database tasks
+* How to add a new field
+* How to create relationships
