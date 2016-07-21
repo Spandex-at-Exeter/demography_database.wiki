@@ -159,4 +159,4 @@ python manage.py runserver
  * Role = 2 (to make the account an administrator)
  * Confirmed = 1 (to act as if you have confirmed your email address whilst the server does not currently send out confirmations emails)
 
-Now the database is up and running!
+* Now the database is up and running!
