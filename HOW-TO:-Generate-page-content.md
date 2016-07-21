@@ -4,6 +4,7 @@ Writing a webpage in a template is much the same as using normal HTML mark-up to
 ```
 <h1>Page title</h1>
 ```
+If you need ideas or guides to using HTML use the [w3schools.com reference](http://www.w3schools.com/html/default.asp)
 
 ## Getting information from the database
 Depending on how the page class is defined, there may be information from which you can generate a page. For example, this page defined in **views.py** (not in the page template) queries the database for all species and returns it so that it can be used when rendering the template:
@@ -70,4 +71,3 @@ Or how about rendering it as a table:
     </table>
 {% endblock %}
 ```
- 
