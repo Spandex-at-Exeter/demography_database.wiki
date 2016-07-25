@@ -1,7 +1,15 @@
 **Set up and resources**
 
+* [Setting up a local development server](https://github.com/sargentfrancesca/demography_database/wiki/.Local-Development-Set-up)
+* [How to Github](https://github.com/sargentfrancesca/demography_database/wiki/.-How-to-Github)
+* [Resources](https://github.com/sargentfrancesca/demography_database/wiki/.Resources)
 
 **Making pages**
-
+1. [Basic page](https://github.com/sargentfrancesca/demography_database/wiki/Pages-1:-Create-a-blank-page)
+2. [Page content](https://github.com/sargentfrancesca/demography_database/wiki/Pages-2:-Generate-page-content)
+3. [Using Dynamic URLs](https://github.com/sargentfrancesca/demography_database/wiki/Pages-3:-Dynamic-URL-Page-Generation)
+4. [Sortable tables](https://github.com/sargentfrancesca/demography_database/wiki/Pages-4:-Making-Tables-Sortable-with-List.js)
+5. [Bootstrap HTML + CSS](https://github.com/sargentfrancesca/demography_database/wiki/Pages-5:-Using-Bootstrap-3.0)
 
 **Making forms**
+1. [Basic form](https://github.com/sargentfrancesca/demography_database/wiki/Forms-1:-Creating-a-Basic-Form)
