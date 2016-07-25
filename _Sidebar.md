@@ -5,6 +5,7 @@
 * [Resources](https://github.com/sargentfrancesca/demography_database/wiki/.Resources)
 
 **Making pages**
+
 1. [Basic page](https://github.com/sargentfrancesca/demography_database/wiki/Pages-1:-Create-a-blank-page)
 2. [Page content](https://github.com/sargentfrancesca/demography_database/wiki/Pages-2:-Generate-page-content)
 3. [Using Dynamic URLs](https://github.com/sargentfrancesca/demography_database/wiki/Pages-3:-Dynamic-URL-Page-Generation)
@@ -12,4 +13,5 @@
 5. [Bootstrap HTML + CSS](https://github.com/sargentfrancesca/demography_database/wiki/Pages-5:-Using-Bootstrap-3.0)
 
 **Making forms**
+
 1. [Basic form](https://github.com/sargentfrancesca/demography_database/wiki/Forms-1:-Creating-a-Basic-Form)
