@@ -3,12 +3,12 @@
 ## Database structure and migration
 * Fix migration problem, matrices are grouped by population name, rather than geometries
 * Add GBIF taxon key field
-* Other submatrices (U+F+C)
-* Stage Classes
-* Data from descriptor file (not in compadre 3.2.1)
+* Add other submatrices (U+F+C)
+* Add stage classes
+* Add data from descriptor file (not in compadre 3.2.1)
  * study reason
  * etc
-* add other fields (once decisions have been made)
+* Add other fields (once decisions have been made)
  * matrix independence
 
 ## Functionality
@@ -30,6 +30,8 @@
 ## Formatting and data
 * Sort unicode
 * Use taxize R package to get GBIF taxon IDs
+* Get IUCN/ESA/Invasive status?
+
 
 ## Other
 * Get it on to the Exeter server?
