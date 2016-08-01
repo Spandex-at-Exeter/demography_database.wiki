@@ -17,17 +17,4 @@ This project is a web application allowing interactive access to the COMPADRE & 
 
 # Contents of this wiki
 
-##How it works
-* Flask app file structure and components
-* WTF-forms
-* mySQL
-
-##Development guides
-* How to set up a local development server
-* How to create and route a blank page
-* How to make page content
-* How to make forms
-
-## Database tasks
-* How to add a new field
-* How to create relationships
+look right ---->
