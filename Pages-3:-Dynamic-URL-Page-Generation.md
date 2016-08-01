@@ -1,4 +1,4 @@
-# Dynamic app route
+## Dynamic app route
 
 When specifying an app route use pointy brackets to surround the name of a variable, or in this case using int: so that this variable is an integer, this means that if anything that is not an integer will return a 404 error. This sets whatever has been entered into the URL as a variable that is placed within the brackets of the page defining function.
 
