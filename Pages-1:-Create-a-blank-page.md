@@ -24,9 +24,13 @@ Insert your content here
 Open views.py and add a new route specifying the URL of the new page and any methods
 ```
 @main.route('/page_url/')
-# @login_required
+@login_required
 def page_function():
     return render_template('page_template_file.html')
+```
+If log in is required then include this line (as used above)
+```
+@login_required
 ```
 
 ## Create a link to the newly created page on another template, for example:
