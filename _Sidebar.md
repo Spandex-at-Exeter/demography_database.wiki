@@ -4,6 +4,13 @@
 * [How to Github](https://github.com/sargentfrancesca/demography_database/wiki/.-How-to-Github)
 * [Resources](https://github.com/sargentfrancesca/demography_database/wiki/.Resources)
 
+**The database**
+
+* Structure
+* Creation
+* Migration
+* Server
+
 **Making pages**
 
 1. [Basic page](https://github.com/sargentfrancesca/demography_database/wiki/Pages-1:-Create-a-blank-page)
