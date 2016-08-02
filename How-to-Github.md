@@ -19,7 +19,7 @@ python manage.py db migrate
 
 Sometimes you have to do it twice
 
-Sometimes in the migrations/versions py file for the migration you are upgrading from you must replace def `upgrade():` with
+Sometimes in the migrations/versions py file for the migration you are upgrading from you must replace `def  upgrade():` with
 
 ```
 def upgrade():
