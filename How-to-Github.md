@@ -1,17 +1,39 @@
+## Pull
+
+```
+git pull
+```
+
+## Push
+
 Commit to repo
 ```
 git pull
-git add.
+git add .
 git commit -m "description of changes that have been made"
 git push
 ```
 
-Merge
-```
-git pull
-```
+If we have made a database change in the commit put [db] in commit message
 
-Upgrade database
+You can reference users in the commit emssages with @username
+
+You can reference issues in the commit messages by referencing the number eg. #30
+
+You can close issues by saying 
+```resolves #10```
+or
+```closes #10```
+
+On the Github help pages
+
+[Closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
+
+[Autolinked references and URLs](https://help.github.com/articles/autolinked-references-and-urls/)
+
+## After you have pulled
+
+If there has been a database change you must upgrade database
 ```
 python manage.py db upgrade
 python manage.py db migrate
@@ -19,7 +41,7 @@ python manage.py db migrate
 
 Sometimes you have to do it twice
 
-Sometimes in the migrations/versions py file for the migration you are upgrading from you must replace `def  upgrade():` with
+And occasionally in the migrations/versions py file for the migration you are upgrading from you must replace `def  upgrade():` with
 
 ```
 def upgrade():
