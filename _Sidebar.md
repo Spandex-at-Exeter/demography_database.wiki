@@ -8,7 +8,7 @@
 
 * Structure
 * Creation
-[Creating Meta Tables](https://github.com/sargentfrancesca/demography_database/wiki/Adding-removing-a-Meta-Table)
+* [Creating Meta Tables](https://github.com/sargentfrancesca/demography_database/wiki/Adding-removing-a-Meta-Table)
 * Migration
 * Server
 
