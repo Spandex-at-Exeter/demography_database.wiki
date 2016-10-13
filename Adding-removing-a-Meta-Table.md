@@ -1,7 +1,7 @@
 # Adding/Removing a Meta Table
 
 ## Adding a Meta Table
-
+### Creating the model and migrating the data
 1. Add to the relevant JSON file in app/data-migrate folder. If the meta table is applicable to the `Population` model, for example, add as an entry in `app/data-migrate/populations.json`.
 
 `{"Population":{"InvasiveStatusStudy":[{"status_name":"Native","status_description":"The species population is studied in its native distribution"},{"status_name":"Introduced","status_description":"The species population is studied outside of its native range"},{"status_name":"Invasive","status_description":"The species is studied outside of its native range and is invasive"},{"status_name":"NA","status_description":"Not Applicable"}]}}`
@@ -70,5 +70,23 @@
     * `def migrate_meta():`
 
 7. Finally, run `python manage.py migrate_meta` to migrate the JSON data into the database.
+
+### Adding the meta table to meta.html
+1. In `main/views.py`, in the function `meta_tables_json()`, add the model name as a key with an empty array as the value to the dict within the relevant parent model. 
+
+        meta_tables = {"Population" : {"Ecoregion" : [], "Continent" : [] , "InvasiveStatusStudy" : []}}
+
+2. Below, add the model Queryset to the dict - this way, the code is simply easier on the eye, and much easier to debug than entering each model within the dict declaration.
+    
+        meta_tables["Population"]["InvasiveStatusStudy"].extend(InvasiveStatusStudy.query.all())
+
+3. In `app/templates/meta.html`, display the values of the meta table under the parent model section. To do this, use Jinja2 templating to loop through the Queryset as accessed through `meta` dict. Check back to the model to ensure the correct field names are to be displayed.
+    
+        <h2>Populations</h2>
+        <h3>Invasive Status Study</h3>
+            {% for inv in meta.Population.InvasiveStatusStudy %}
+                <code>{{ inv.status_name }}</code> : {{ inv.status_description }}<br/>
+            {% endfor %}
+        <hr/>
 
 8. From here, you may need to adjust any CSV migration commands, or create form fields in `forms.py` to be handled in `views.py`. [To be expanded]
