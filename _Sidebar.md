@@ -7,6 +7,7 @@
 **The database**
 
 * Structure
+* [Adding fields to existing models](https://github.com/sargentfrancesca/demography_database/wiki/Adding-a-new-field-to-an-existing-model)
 * Creation
 * [Creating Meta Tables](https://github.com/sargentfrancesca/demography_database/wiki/Adding-removing-a-Meta-Table)
 * Migration
