@@ -13,6 +13,8 @@ Apache, php, phpMyAdmin and mySQL can all set up in Windows using [AppServ](http
 
 Apache, php and mySQL installation information for Linux [here](http://howtoubuntu.org/how-to-install-lamp-on-ubuntu) and phpMyAdmin [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-16-04)
 
+If you have a mac then google it...
+
 ## Setting up Python and virtualenv in Windows ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg)
 * [Download and install Python 2.7](https://www.python.org/downloads/)
 * Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
