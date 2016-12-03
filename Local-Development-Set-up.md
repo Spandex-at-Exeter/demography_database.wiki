@@ -1,6 +1,6 @@
 # Guide to setting up a local development server in Windows or Unix (Mac/linux)
 
-> Quoted sections like these are for extra clarification or troubleshooting if error occur.
+> Quoted sections like these are for clarification or troubleshooting if errors occur.
 
 ## Requirements:
 * Python 2.7
@@ -120,12 +120,26 @@ class DevelopmentConfig(Config):
     SQLALCHEMY_DATABASE_URI = os.environ.get('DEV_DATABASE_URL') or \
         'mysql://demog_compadre:password@localhost/demog_compadre'
 ```
-* In the console run these scripts:
+
+## Migrating the database from a flat CSV into mySQL ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
+
+
+* Remove the migrations folder either deleting it from explorer/finder or by in bash with:
+`rm -r migrations/`
+
+* On phpMyAdmin, drop the database, and then make a new one with the name `demog_compadre`
+* On the Operations tab for the *whole* database, make sure the `utf8_general_ci` is the collation
+* Run this script to initialise the database in mySQL
+```
+python manage.py db init
+```
+* Migrate the structure of the database into mySQL using these three lines of code (type into console one by one):
 ```
 python manage.py db migrate
 python manage.py db upgrade
 python manage.py db migrate
 ```
+
 > NOTE: If you get _ImportError: No module named MySQLdb_ you need to add `MySQL-python==1.2.5` to the requirements (requirements/common.txt) and run the following scripts:
 > In unix only:
 > ```
@@ -147,16 +161,28 @@ python manage.py db migrate
 
 > If you get `_OSError: [Errno 2] No such file or directory: 'migrations/versions'_` or `WindowsError: [Error 3] The system cannot find the path specified: 'migrations\\versions/*.*'` (depending on operating system) you will need to create an empty folder called 'versions' in the migrations folder.
 
+* Migrate the meta-tables into mySQL
+```
+python manage.py migrate_meta
+```
+`python manage.py shell` then `Institute.migrate()` ?
 
-* Edit the manage.py file so that it loads the correct file to import then run script to import the CSV:
+* Go onto phpMyAdmin > demog_compadre > user and on the insert tab:
 ```
-input_file = UnicodeDictReader(open("app/compadre/compadreFlat3.csv", "rU"))
+email address: lifecycle@exeter.ac.uk
+username: admin
+role_id: 2
+password: toaster (select as md5 on the function dropdown)
+confirmed: 1
+institute_id: 2
+institute_confirmed: 1
 ```
-* Currently you have to comment out some lines that refer to versions... (to be fixed)
-* In the console run this script:
+Then press `go`
+
+* Finally, migrate all the data from the database into the mySQL database (this takes a while) by runnning: 
 ```
-python manage.py csv_migrate
-```
+python manage.py csv_migrate_new
+``` 
 
 ## Running the server and creating an account ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg)
 
