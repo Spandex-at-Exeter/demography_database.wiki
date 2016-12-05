@@ -113,7 +113,7 @@ pip install -r requirements/common.txt
 
 * Ignore all the other tick boxes at the bottom and press `go`
 
-## Make the Flask app talk to the SQL database ![](https://www.ospeedy.com/dll/images/microsoft_logo.png) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
+## Make the Flask app talk to the SQL database *Unix* + *Windows*
 
 * Change the config.py file so that the flask app connects to the mySQL database, changing 'password' to the password you set when creating the mySQL database.
 ```
