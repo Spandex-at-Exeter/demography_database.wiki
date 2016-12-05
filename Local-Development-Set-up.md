@@ -15,7 +15,7 @@ Apache, php and mySQL installation information for Linux [here](http://howtoubun
 
 If you have a mac then google it...
 
-## Setting up Python and virtualenv in Windows ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg)
+## Setting up Python and virtualenv in Windows ![](https://www.ospeedy.com/dll/images/microsoft_logo.png)
 * [Download and install Python 2.7](https://www.python.org/downloads/)
 * Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
 * Install setuptools by downloading a script called ez_setup.py from [here](https://bootstrap.pypa.io/ez_setup.py) (save it locally then navigate to the directory where you saved in and run the script then install virtualenv.)
@@ -49,7 +49,7 @@ make
 sudo checkinstall
 ```
 
-## Setting up the virtual environment in Windows ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg)
+## Setting up the virtual environment in Windows ![](https://www.ospeedy.com/dll/images/microsoft_logo.png)
 
 * Clone repository from Github by either downloading it as a zip, using Github desktop or through git on the command line.
 * In command prompt navigate into the directory (adapt code below navigate to where you cloned the repo to), create virtual environment and start the virtual environment:
@@ -102,7 +102,7 @@ source venv/bin/activate
 pip install -r requirements/common.txt
 ```
 
-## Setting up the SQL database ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
+## Setting up the SQL database ![](https://www.ospeedy.com/dll/images/microsoft_logo.png) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
 
 * Install mySQL, php and phpMyAdmin + local apache server, known in linux speak as a LAMP stack, full ubuntu tutorial [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04) and phpMyAdmin [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04) or if on windows use [AppServ](https://www.appservnetwork.com/en/).
 * Log into phpMyadmin from http://localhost/phpmyadmin/ with username = root and password as created in set-up.
@@ -113,7 +113,7 @@ pip install -r requirements/common.txt
 
 * Ignore all the other tick boxes at the bottom and press `go`
 
-## Make the Flask app talk to the SQL database ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
+## Make the Flask app talk to the SQL database ![](https://www.ospeedy.com/dll/images/microsoft_logo.png) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
 
 * Change the config.py file so that the flask app connects to the mySQL database, changing 'password' to the password you set when creating the mySQL database.
 ```
@@ -123,7 +123,7 @@ class DevelopmentConfig(Config):
         'mysql://demog_compadre:password@localhost/demog_compadre'
 ```
 
-## Migrating the database from a flat CSV into mySQL ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
+## Migrating the database from a flat CSV into mySQL ![](https://www.ospeedy.com/dll/images/microsoft_logo.png) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
 
 
 * Remove the migrations folder either deleting it from explorer/finder or by in bash with:
@@ -186,24 +186,12 @@ Then press `go`
 python manage.py csv_migrate_new
 ``` 
 
-## Running the server and creating an account ![](https://voicepoint.ch/wordpress/wp-content/themes/voicepoint/img/support_win.jpg) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg)
+## Running the server[](http://www.ospeedy.com/dll/images/microsoft_logo.png) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg)
 
-* Launch into the python manage.py shell with:
-```
-python manage.py shell
-```
-* You know you are in the python shell because of the triple chevron, run this code:
-```
->>> Role.insert_roles
-```
 * Now you can launch the app with:
 ```
 python manage.py runserver
 ```
-* Go into the Flask app web page (the terminal will state the address the server is running on eg. http://127.0.0.1:5000/) and create a user on the website.
-
-* Go onto phpMyAdmin and for the account you have just created change these variables
- * Role = 2 (to make the account an administrator)
- * Confirmed = 1 (to act as if you have confirmed your email address whilst the server does not currently send out confirmations emails)
+* Go into the Flask app web page (the terminal will state the address the server is running on eg. http://127.0.0.1:5000/) and log in using the user we created before email: lifecycle@exeter.ac.uk, pw:toaster
 
 * Now the database is up and running!
