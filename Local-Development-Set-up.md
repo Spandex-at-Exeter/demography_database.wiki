@@ -15,7 +15,7 @@ Apache, php and mySQL installation information for Linux [here](http://howtoubun
 
 If you have a mac then google it...
 
-## Setting up Python and virtualenv in Windows ![](https://www.ospeedy.com/dll/images/microsoft_logo.png)
+## Setting up Python and virtualenv in *Windows*
 * [Download and install Python 2.7](https://www.python.org/downloads/)
 * Add python to path (My Computer -> Properties -> Advanced system settings -> Environment variables -> Edit... and add the path of your python install)
 * Install setuptools by downloading a script called ez_setup.py from [here](https://bootstrap.pypa.io/ez_setup.py) (save it locally then navigate to the directory where you saved in and run the script then install virtualenv.)
@@ -25,7 +25,7 @@ python ez_setup.py
 easy_install virtualenv
 ```
 
-## Setting up Python and virtualenv in Unix ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg)
+## Setting up Python and virtualenv in *Unix*
 
 * Install  dependencies:
 ```
@@ -49,7 +49,7 @@ make
 sudo checkinstall
 ```
 
-## Setting up the virtual environment in Windows ![](https://www.ospeedy.com/dll/images/microsoft_logo.png)
+## Setting up the virtual environment in *Windows* 
 
 * Clone repository from Github by either downloading it as a zip, using Github desktop or through git on the command line.
 * In command prompt navigate into the directory (adapt code below navigate to where you cloned the repo to), create virtual environment and start the virtual environment:
@@ -78,7 +78,7 @@ pip install -r requirements\common.txt
 > Now rerun the code to install requirements.
 > (This may no longer be an issue)
 
-## Setting up the virtual environment in Unix ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg)
+## Setting up the virtual environment in *Unix*
 
 * Install git:
 ```
@@ -102,7 +102,7 @@ source venv/bin/activate
 pip install -r requirements/common.txt
 ```
 
-## Setting up the SQL database ![](https://www.ospeedy.com/dll/images/microsoft_logo.png) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
+## Setting up the SQL database *Unix* + *Windows*
 
 * Install mySQL, php and phpMyAdmin + local apache server, known in linux speak as a LAMP stack, full ubuntu tutorial [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04) and phpMyAdmin [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04) or if on windows use [AppServ](https://www.appservnetwork.com/en/).
 * Log into phpMyadmin from http://localhost/phpmyadmin/ with username = root and password as created in set-up.
@@ -123,8 +123,7 @@ class DevelopmentConfig(Config):
         'mysql://demog_compadre:password@localhost/demog_compadre'
 ```
 
-## Migrating the database from a flat CSV into mySQL ![](https://www.ospeedy.com/dll/images/microsoft_logo.png) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg) 
-
+## Migrating the database from a flat CSV into mySQL *Unix* + *Windows*
 
 * Remove the migrations folder either deleting it from explorer/finder or by in bash with:
 `rm -r migrations/`
@@ -186,7 +185,7 @@ Then press `go`
 python manage.py csv_migrate_new
 ``` 
 
-## Running the server[](http://www.ospeedy.com/dll/images/microsoft_logo.png) ![](https://docs.labtechsoftware.com/LabTech10/Content/Resources/Images/icon_linux.jpg)
+## Running the server *Unix* + *Windows*
 
 * Now you can launch the app with:
 ```
