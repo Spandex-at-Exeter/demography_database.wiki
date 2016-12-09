@@ -1,3 +1,13 @@
+# Quick set-up
+(if you've already got everything installed)
+
+Command prompt (windows)
+```
+cd demography_database
+venv\Scripts\activate
+python manage.py runserver
+```
+
 # Guide to setting up a local development server in Windows or Unix (Mac/linux)
 
 > Quoted sections like these are for clarification or troubleshooting if errors occur.
@@ -152,7 +162,7 @@ python manage.py db migrate
 > ```
 > However in Windows if you still have the error `Failed building wheel for MySQL-python` then you will have to run this line, the file should already be in the repo
 > ```
-> pip install MySQL_python‑1.2.5‑cp27‑none‑win32.whl
+> pip install requirements\MySQL_python‑1.2.5‑cp27‑none‑win32.whl
 > ```
 > Re run 
 > ```
