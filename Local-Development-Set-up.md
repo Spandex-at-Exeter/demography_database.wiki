@@ -1,14 +1,16 @@
 # Quick set-up
 (if you've already got everything installed)
 
-Command prompt (windows)
+Windows:
+If using appserv you may need to press the windows key, type "apache start" and press enter
+Command prompt
 ```
 cd demography_database
 venv\Scripts\activate
 python manage.py runserver
 ```
 deactivate venv with `deactivate`
-# Guide to setting up a local development server in Windows or Unix (Mac/linux)
+# Guide to setting up a local development server
 
 > Quoted sections like these are for clarification or troubleshooting if errors occur.
 
