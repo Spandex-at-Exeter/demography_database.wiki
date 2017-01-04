@@ -207,6 +207,8 @@ python manage.py runserver
 
 * Now the database is up and running!
 
+## To exit the server and virtual environment *Unix* + *Windows*
+
 * To exit the running server, press CTRL + C 
 
 * To exit the virtual environment within your terminal, please use:
