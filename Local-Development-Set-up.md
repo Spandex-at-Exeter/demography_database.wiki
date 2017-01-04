@@ -206,3 +206,11 @@ python manage.py runserver
 * Go into the Flask app web page (the terminal will state the address the server is running on eg. http://127.0.0.1:5000/) and log in using the user we created before email: lifecycle@exeter.ac.uk, pw:toaster
 
 * Now the database is up and running!
+
+* To exit the running server, press CTRL + C 
+
+* To exit the virtual environment within your terminal, please use:
+
+```
+deactivate
+```
