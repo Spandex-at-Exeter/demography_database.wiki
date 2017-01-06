@@ -50,3 +50,7 @@ def upgrade():
     
     ### end Alembic commands ###
 ```
+
+If you have changes a metatable do:
+
+`python manage.py migrate_meta`
