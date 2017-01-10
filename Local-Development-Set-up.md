@@ -198,28 +198,26 @@ python manage.py csv_migrate_new
 
 ## Installing flask-SQLAlchemy development version
 
-Visit this in your browser http://github.com/mitsuhiko/flask-sqlalchemy/zipball/master#egg=Flask-SQLAlchemy-dev - it should download a zip file
+* Visit this link: [Flask-SQLAlchemy-dev](http://github.com/mitsuhiko/flask-sqlalchemy/zipball/master#egg=Flask-SQLAlchemy-dev) in your browser it should download a zip file. Unzip the folder, and move it to demography_database (can be done in Finder)
 
-Unzip the folder, and move it to demography_database (can be done in Finder)
-
-In your terminal, navigate to your demography_database folder and activate the virtualenv. This might be something along the lines of...
+* In your terminal, navigate to your demography_database folder and activate the virtualenv. This might be something along the lines of (depending on your operating system)...
 ```
 cd ~/Sites/demography_database
 	source bin/activate
 ```
-This will ensure that the dependency we are about to install will be installed correctly to our environment.
+* This will ensure that the dependency we are about to install will be installed correctly to our environment.
 
-In your terminal, navigate to the unzipped folder. This is likely to be something along the lines of..
+* In your terminal, navigate to the unzipped folder. This is likely to be something along the lines of... (depending on your operating system)
 ```
 cd mitsuhiko-flask-sqlalchemy-cd9d002/
 ```
-Finally, run the setup.py script
+* Finally, run the setup.py script
 ```
 python setup.py install
 ```
-The dev version of Flask-SQLAlchemy should now be installed to your environment
+* The dev version of Flask-SQLAlchemy should now be installed to your environment
 
-then get into the virtual environment and run
+* Then get into the virtual environment and run
 
 ```
 python manage.py version_current
