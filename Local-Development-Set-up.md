@@ -178,7 +178,6 @@ python manage.py db migrate
 ```
 python manage.py migrate_meta
 ```
-`python manage.py shell` then `Institute.migrate()` ?
 
 * Go onto phpMyAdmin > demog_compadre > user and on the insert tab:
 ```
