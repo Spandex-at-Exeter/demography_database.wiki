@@ -220,6 +220,12 @@ python setup.py install
 ```
 The dev version of Flask-SQLAlchemy should now be installed to your environment
 
+then get into the virtual environment and run
+
+```
+python manage.py version_current
+```
+
 ## Running the server *Unix* + *Windows*
 
 * Now you can launch the app with:
