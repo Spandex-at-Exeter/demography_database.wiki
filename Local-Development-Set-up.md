@@ -197,6 +197,29 @@ Then press `go`
 python manage.py csv_migrate_new
 ``` 
 
+## Installing flask-SQLAlchemy development version
+
+Visit this in your browser http://github.com/mitsuhiko/flask-sqlalchemy/zipball/master#egg=Flask-SQLAlchemy-dev - it should download a zip file
+
+Unzip the folder, and move it to demography_database (can be done in Finder)
+
+In your terminal, navigate to your demography_database folder and activate the virtualenv. This might be something along the lines of...
+```
+cd ~/Sites/demography_database
+	source bin/activate
+```
+This will ensure that the dependency we are about to install will be installed correctly to our environment.
+
+In your terminal, navigate to the unzipped folder. This is likely to be something along the lines of..
+```
+cd mitsuhiko-flask-sqlalchemy-cd9d002/
+```
+Finally, run the setup.py script
+```
+python setup.py install
+```
+The dev version of Flask-SQLAlchemy should now be installed to your environment
+
 ## Running the server *Unix* + *Windows*
 
 * Now you can launch the app with:
