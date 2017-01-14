@@ -10,6 +10,15 @@ venv\Scripts\activate
 python manage.py runserver
 ```
 deactivate venv with `deactivate`
+
+Unix:
+```
+cd demography_database
+source venv\bin\activate
+python manage.py runserver
+```
+deactivate venv with `deactivate`
+
 # Guide to setting up a local development server
 
 > Quoted sections like these are for clarification or troubleshooting if errors occur.
