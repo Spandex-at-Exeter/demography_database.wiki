@@ -7,6 +7,7 @@
 **The database**
 
 * Structure
+* [publication_purpose many-to-many relationship](https://github.com/sargentfrancesca/demography_database/wiki/Publication_purpose-many-to-many-relationship)
 * [Adding fields to existing models](https://github.com/sargentfrancesca/demography_database/wiki/Adding-a-new-field-to-an-existing-model)
 * Creation
 * [Creating Meta Tables](https://github.com/sargentfrancesca/demography_database/wiki/Adding-removing-a-Meta-Table)
