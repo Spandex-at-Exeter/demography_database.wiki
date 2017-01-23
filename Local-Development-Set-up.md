@@ -123,6 +123,27 @@ source venv/bin/activate
 pip install -r requirements/common.txt
 ```
 
+## Installing flask-SQLAlchemy development version
+
+* Visit this link: [Flask-SQLAlchemy-dev](http://github.com/mitsuhiko/flask-sqlalchemy/zipball/master#egg=Flask-SQLAlchemy-dev) in your browser it should download a zip file. Unzip the folder, and move it to demography_database (can be done in Finder)
+
+* In your terminal, navigate to your demography_database folder and activate the virtualenv. This might be something along the lines of (depending on your operating system)...
+```
+cd ~/Sites/demography_database
+	source bin/activate
+```
+* This will ensure that the dependency we are about to install will be installed correctly to our environment.
+
+* In your terminal, navigate to the unzipped folder. This is likely to be something along the lines of... (depending on your operating system)
+```
+cd mitsuhiko-flask-sqlalchemy-cd9d002/
+```
+* Finally, run the setup.py script
+```
+python setup.py install
+```
+* The dev version of Flask-SQLAlchemy should now be installed to your environment
+
 ## Setting up the SQL database *Unix* + *Windows*
 
 * Install mySQL, php and phpMyAdmin + local apache server, known in linux speak as a LAMP stack, full ubuntu tutorial [here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04) and phpMyAdmin [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04) or if on windows use [AppServ](https://www.appservnetwork.com/en/).
@@ -183,6 +204,7 @@ python manage.py db migrate
 
 > If you get `_OSError: [Errno 2] No such file or directory: 'migrations/versions'_` or `WindowsError: [Error 3] The system cannot find the path specified: 'migrations\\versions/*.*'` (depending on operating system) you will need to create an empty folder called 'versions' in the migrations folder.
 
+
 * Migrate the meta-tables into mySQL
 ```
 python manage.py migrate_meta
@@ -205,32 +227,7 @@ Then press `go`
 * `python manage.py migrate_comadre`for just COMADRE
 * `python manage.py migrate_all` for both COMPADRE and COMADRE (**recommended**) 
 
-## Installing flask-SQLAlchemy development version
 
-* Visit this link: [Flask-SQLAlchemy-dev](http://github.com/mitsuhiko/flask-sqlalchemy/zipball/master#egg=Flask-SQLAlchemy-dev) in your browser it should download a zip file. Unzip the folder, and move it to demography_database (can be done in Finder)
-
-* In your terminal, navigate to your demography_database folder and activate the virtualenv. This might be something along the lines of (depending on your operating system)...
-```
-cd ~/Sites/demography_database
-	source bin/activate
-```
-* This will ensure that the dependency we are about to install will be installed correctly to our environment.
-
-* In your terminal, navigate to the unzipped folder. This is likely to be something along the lines of... (depending on your operating system)
-```
-cd mitsuhiko-flask-sqlalchemy-cd9d002/
-```
-* Finally, run the setup.py script
-```
-python setup.py install
-```
-* The dev version of Flask-SQLAlchemy should now be installed to your environment
-
-* Then get into the virtual environment and run
-
-```
-python manage.py version_current
-```
 
 ## Running the server *Unix* + *Windows*
 
