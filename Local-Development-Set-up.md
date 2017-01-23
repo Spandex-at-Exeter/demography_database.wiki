@@ -200,10 +200,10 @@ institute_confirmed: 1
 ```
 Then press `go`
 
-* Finally, migrate all the data from the database into the mySQL database (this takes a while) by runnning: 
-```
-python manage.py csv_migrate_new
-``` 
+* Finally, migrate all the data from the database into the mySQL database (this takes a while) by running: 
+* `python manage.py migrate_compadre` for just COMPADRE
+* `python manage.py migrate_comadre`for just COMADRE
+* `python manage.py migrate_all` for both COMPADRE and COMADRE (**recommended**) 
 
 ## Installing flask-SQLAlchemy development version
 
