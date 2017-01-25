@@ -11,6 +11,7 @@
 * [Frozen-Flask](https://nicolas.perriault.net/code/2012/dead-easy-yet-powerful-static-website-generator-with-flask/) - Generating static webpages with Flask, useful for sharing progress and front end ideas.
 * [List.js](http://www.listjs.com/) - A JavaScript that adds search, sort, filters and flexibility to plain HTML lists and tables.
 * [Editable Table Widget](https://mindmup.github.io/editable-table/) - Editable jQuery Bootstrap spreadsheet
+* [MySQL collation types](https://dev.mysql.com/doc/refman/5.7/en/charset-applications.html)
 
 
 
