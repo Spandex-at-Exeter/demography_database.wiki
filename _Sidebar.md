@@ -3,6 +3,7 @@
 * [Setting up a local development server](https://github.com/sargentfrancesca/demography_database/wiki/Local-Development-Set-up)
 * [How to Github](https://github.com/sargentfrancesca/demography_database/wiki/How-to-Github)
 * [Resources](https://github.com/sargentfrancesca/demography_database/wiki/Resources)
+* [Troubleshooting errors](https://github.com/sargentfrancesca/demography_database/wiki/I-got-an-error,-help!)
 
 **The database**
 
