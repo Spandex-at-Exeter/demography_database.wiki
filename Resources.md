@@ -1,6 +1,7 @@
 # Resource Files
 * [Example config.py file](https://github.com/sargentfrancesca/demography_database/wiki/Example-config.py-file) - To be saved at the root of the project.
 * [Example VirtualHost file for Server](https://github.com/sargentfrancesca/demography_database/wiki/Example-VirtualHost-file-for-Server) - This routes the project folder as the website, and activates the wsgi file.
+* [Example .wsgi file for Server](https://github.com/sargentfrancesca/demography_database/wiki/Example-wsgi-file-for-Server)
 
 
 #Key Resources
