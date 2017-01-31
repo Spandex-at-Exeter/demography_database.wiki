@@ -12,8 +12,8 @@
 * [Adding fields to existing models](https://github.com/sargentfrancesca/demography_database/wiki/Adding-a-new-field-to-an-existing-model)
 * Creation
 * [Creating Meta Tables](https://github.com/sargentfrancesca/demography_database/wiki/Adding-removing-a-Meta-Table)
-* Migration
-* Server
+* [Server tasks](https://github.com/sargentfrancesca/demography_database/wiki/Server-tasks)
+* [Download the database](https://github.com/sargentfrancesca/demography_database/wiki/Download-as-csv)
 
 **Making pages**
 
