@@ -1,3 +1,7 @@
+# Resource Files
+* [Example config.py file](https://github.com/sargentfrancesca/demography_database/wiki/Example-config.py-file) - To be saved at the root of the project.
+
+
 #Key Resources
 
 * [Flask Documentation](http://flask.pocoo.org/docs/0.11/) - Flask’s official documentation 
