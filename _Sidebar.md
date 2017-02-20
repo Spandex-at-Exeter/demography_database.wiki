@@ -27,3 +27,7 @@
 **Making forms**
 
 1. [Basic form](https://github.com/sargentfrancesca/demography_database/wiki/Forms-1:-Creating-a-Basic-Form)
+
+**Ideas**
+
+1. [Ideas](https://github.com/Spandex-at-Exeter/demography_database/wiki/Ideas)
