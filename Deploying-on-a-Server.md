@@ -26,6 +26,22 @@ yum install --upgrade yum
 yum install --upgrade virtualenv
 yum groupinstall “development tools”
 yum install maria-db devel
+
+
+```
+
+demography-database - virtual environment, so to load the virtual environment from the server I need to use
+
+```
+demography-database/bin/activate 
+```
+
+```
+/var/www/html/demography-database 
+```
+
+```
+pip install Oauth2
 ```
 
 ## Downloading the project
