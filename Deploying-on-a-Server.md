@@ -10,15 +10,15 @@ The database is currently deployed on a BioLinux server, and runs the Flask fram
 4. PIP & VirtualEnv
 
 MAC
-'''
+```
         sudo apt-get install python-pip python-dev build-essential 
         sudo pip install --upgrade pip
         sudo pip install --upgrade virtualenv
-'''
+```
 or
 
 Centos OS
-'''
+```
 yum install epel-release    
 yum install python-pip 
 yum install python-devel
@@ -26,7 +26,7 @@ yum install --upgrade yum
 yum install --upgrade virtualenv
 yum groupinstall “development tools”
 yum install maria-db devel
-'''
+```
 
 ## Downloading the project
 The GitHub repository for the project is available [here](https://github.com/sargentfrancesca/demography_database).
