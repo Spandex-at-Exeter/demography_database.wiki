@@ -10,6 +10,9 @@ The database is currently deployed on a BioLinux server, and runs the Flask fram
 4. PIP & VirtualEnv
 
         sudo apt-get install python-pip python-dev build-essential 
+        or
+        yum install python-pip python-dev build-essential
+
         sudo pip install --upgrade pip
         sudo pip install --upgrade virtualenv
 
