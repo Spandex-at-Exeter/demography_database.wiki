@@ -51,19 +51,25 @@ Note: It is recommended that you install maria-db instead of mySQL db, they are 
 yum install maria-db devel
 ```
 
-5. Install mod_wsgi on apache
+5. Install the Dev version of Flask SQL-Alchemy, and return to the project root.
+
+cd mitsuhiko-flask-sqlalchemy-cd9d002/
+python setup.py install
+cd ..
+
+6. Install mod_wsgi on apache
 ```
 ?
 ```
 
-6. Install OAuth2 - Python package to work with Google Authentication
+7. Install OAuth2 - Python package to work with Google Authentication
 
 ```
 pip install oauth2
 pip install --upgrade oauth2client
 ```
 
-7. Install Google-API-Python-Client?
+8. Install Google-API-Python-Client?
 ```
 pip install --upgrade google-api-python-client
 ```
