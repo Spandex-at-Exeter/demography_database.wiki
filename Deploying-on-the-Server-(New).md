@@ -36,6 +36,9 @@ yum install maria-db devel
 ?
 ```
 
+###Setting up the COMPADRE user on the server 
+###
+
 ### Accessing server to push new changes - need to be on Exeter Ethernet ###
 
 1. Open terminal
