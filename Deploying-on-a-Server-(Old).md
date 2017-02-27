@@ -9,7 +9,7 @@ The database is currently deployed on a BioLinux server, and runs the Flask fram
 3. Python 2.7.
 4. PIP & VirtualEnv
 
-MAC
+MAC - Ubuntu 14
 ```
         sudo apt-get install python-pip python-dev build-essential 
         sudo pip install --upgrade pip
@@ -17,7 +17,7 @@ MAC
 ```
 or
 
-Centos OS
+Centos OS - For more information, please see deploying to server (new) wiki page here: https://github.com/Spandex-at-Exeter/demography_database/wiki/Deploying-on-the-Server-(New)
 ```
 yum install epel-release    
 yum install python-pip 
