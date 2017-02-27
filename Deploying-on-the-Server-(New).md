@@ -16,15 +16,33 @@ https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mys
 
 https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-with-apache-on-a-centos-7-server
 
-3. Python 2.7, Epel, PIP & VirtualEnv
+3. Python 2.7
+
+Please see the following guide to install Python 2.7 on CentOS 7
+
+https://www.digitalocean.com/community/tutorials/common-python-tools-using-virtualenv-installing-with-pip-and-managing-packages
+
+4. Installing Epel, PIP & VirtualEnv
 
 ```
+yum install --upgrade yum
 yum install epel-release
 yum install python-pip
 yum install python-devel
+```
+
+```
 yum install --upgrade yum
 yum install --upgrade virtualenv
 yum groupinstall "development tools"
+```
+
+Create a VirtualEnvironment for the project (here it is named demography-database), activate it, then use PIP to recursively install the requirements.
+
+```
+virtualenv demography-database
+source demography-database/bin/activate
+pip install -r requirements.txt
 ```
 
 Note: It is recommended that you install maria-db instead of mySQL db, they are almost the same. For more information, see: https://seravo.fi/2015/10-reasons-to-migrate-to-mariadb-if-still-using-mysql
@@ -33,9 +51,21 @@ Note: It is recommended that you install maria-db instead of mySQL db, they are 
 yum install maria-db devel
 ```
 
-4. Install mod_wsgi on apache
+5. Install mod_wsgi on apache
 ```
 ?
+```
+
+6. Install OAuth2 - Python package to work with Google Authentication
+
+```
+pip install oauth2
+pip install --upgrade oauth2client
+```
+
+7. Install Google-API-Python-Client?
+```
+pip install --upgrade google-api-python-client
 ```
 
 ###Setting up the COMPADRE user on the server 
