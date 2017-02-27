@@ -3,7 +3,8 @@
 * [Setting up a local development server](https://github.com/sargentfrancesca/demography_database/wiki/Local-Development-Set-up)
 * [How to Github](https://github.com/sargentfrancesca/demography_database/wiki/How-to-Github)
 * [Resources](https://github.com/sargentfrancesca/demography_database/wiki/Resources)
-* [Server Deployment Instructions](https://github.com/sargentfrancesca/demography_database/wiki/Deploying-on-a-Server)
+* [Server Deployment Instructions-new](https://github.com/sargentfrancesca/demography_database/wiki/Deploying-on-a-Server)
+* [Server Deployment Instructions-old](https://github.com/Spandex-at-Exeter/demography_database/wiki/Deploying-on-a-Server-(Old))
 * [Troubleshooting errors](https://github.com/sargentfrancesca/demography_database/wiki/I-got-an-error,-help!)
 
 **The database**
