@@ -22,6 +22,8 @@ https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmy
 yum install epel-release
 yum install python-pip
 yum install python-devel
+yum install --upgrade yum
+yum install --upgrade virtualenv
 yum groupinstall "development tools"
 ```
 
