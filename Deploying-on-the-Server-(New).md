@@ -12,6 +12,21 @@ These are instructions for deploying on a server, and includes general web deplo
 
 https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7
 
+```
+yum -y install httpd
+systemct1 start httpd.service
+systemctl enable httpd.service
+```
+
+```
+yum install maria-db devel
+systemctl start mariadb
+```
+- follow these steps to secure the mysql database : https://mariadb.com/kb/en/mariadb/mysql_secure_installation/
+
+
+
+
 2. PHPMyAdmin. We have found PHPMyAdmin particularly valuable for database tasks. Digital Ocean again provides instructions for this:
 
 https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-with-apache-on-a-centos-7-server
@@ -48,7 +63,7 @@ pip install -r requirements.txt
 Note: It is recommended that you install maria-db instead of mySQL db, they are almost the same. For more information, see: https://seravo.fi/2015/10-reasons-to-migrate-to-mariadb-if-still-using-mysql
 
 ```
-yum install maria-db devel
+
 ```
 
 5. Install the Dev version of Flask SQL-Alchemy, and return to the project root.
