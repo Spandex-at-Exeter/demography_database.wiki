@@ -12,19 +12,31 @@ These are instructions for deploying on a server, and includes general web deplo
 
 https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7
 
+Install apache 
 ```
 yum -y install httpd
 systemct1 start httpd.service
 systemctl enable httpd.service
 ```
 
+For more info: https://www.howtoforge.com/apache_php_mysql_on_centos_7_lamp
+
+Install mySQL - aka mariadb
 ```
 yum install maria-db devel
 systemctl start mariadb
 ```
 - follow these steps to secure the mysql database : https://mariadb.com/kb/en/mariadb/mysql_secure_installation/
 
+Install PhP
+```
+yum install php php-mysql
+```
 
+- If you know PhP well and want to install some other packages see here for a list of available packages:
+```
+yum search php-
+```
 
 
 2. PHPMyAdmin. We have found PHPMyAdmin particularly valuable for database tasks. Digital Ocean again provides instructions for this:
