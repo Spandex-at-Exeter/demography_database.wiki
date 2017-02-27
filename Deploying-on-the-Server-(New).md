@@ -35,3 +35,22 @@ yum install maria-db devel
 ```
 ?
 ```
+
+### Accessing server to push new changes - need to be on Exeter Ethernet ###
+
+1. Open terminal
+2. SSH into server using Exeter Credentials:
+
+```
+ssh username@144.173.19.59
+```
+
+3. Once logged in accessing the database folder
+```
+cd /var/www/html/demography-database
+```
+
+4. Load the virtual environment 
+```
+source demography-database/bin/activate
+```
