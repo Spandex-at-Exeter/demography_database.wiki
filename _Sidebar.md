@@ -16,6 +16,7 @@
 * [Creating Meta Tables](https://github.com/sargentfrancesca/demography_database/wiki/Adding-removing-a-Meta-Table)
 * [Server tasks](https://github.com/sargentfrancesca/demography_database/wiki/Server-tasks)
 * [Download the database](https://github.com/sargentfrancesca/demography_database/wiki/Download-as-csv)
+* [API guide](https://github.com/Spandex-at-Exeter/demography_database/wiki/API-guide)
 
 **Making pages**
 
