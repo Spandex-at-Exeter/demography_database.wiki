@@ -6,6 +6,21 @@ https://www.futurehosting.com/blog/what-is-the-difference-between-centos-and-ubu
 
 ### Original Deployment of Server ###
 
+Setting up github SSH Keys on Remote Server and Git pull into a temporary folder on server and then make fixes
+
+1. Set up SSH keys
+2. Create a directory called temp on remote server 
+
+```
+cd /var/www/
+mkdir temp
+```
+
+Now all the local website data is on the server
+3. Move the bits we need into the demography-database located in the html folder without disrupting those files that are different to the github
+
+
+
 These are instructions for deploying on a server, and includes general web deployment tasks.
 
 1. The LAMP stack. Digital Ocean provides fantastic instructions for this:
