@@ -6,7 +6,7 @@ https://www.futurehosting.com/blog/what-is-the-difference-between-centos-and-ubu
 
 ### Original Deployment of Server ###
 
-Setting up github SSH Keys on Remote Server and Git pull into a temporary folder on server and then make fixes
+Setting up github SSH Keys on Remote Server and Git pull into a temporary folder on server and then move across into the demography-database directory set-up later on. The reason for not git-pulling straight into the main directory and deploying is because our local development servers have slightly different config and there are a few hurdles to cross to get everything working well on centOS7 instead of our local environments.
 
 1. Set up SSH keys
 2. Create a directory called temp on remote server 
@@ -16,10 +16,7 @@ cd /var/www/
 mkdir temp
 ```
 
-Now all the local website data is on the server
-3. Move the bits we need into the demography-database located in the html folder without disrupting those files that are different to the github
-
-
+Now all the local website data is on the server ready to be used in deployment. Please follow the steps below. 
 
 These are instructions for deploying on a server, and includes general web deployment tasks.
 
