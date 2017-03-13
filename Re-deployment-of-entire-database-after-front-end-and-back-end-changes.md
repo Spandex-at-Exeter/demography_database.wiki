@@ -1,5 +1,5 @@
-### Making website and database changes to Exeter Server ###
-#Note - remember for all these commands, sudo access is required, if you do not have sudo permissions on the demography.ex.ac.uk server, these commands will not work. If you need to apply any changes and need sudo access please contact myself at demographydatabase@gmail.com alongside Dave and M D at the following email - lifecycle@exeter.ac.uk #
+## Making website and database changes to Exeter Server ##
+####Note - remember for all these commands, sudo access is required, if you do not have sudo permissions on the demography.ex.ac.uk server, these commands will not work. If you need to apply any changes and need sudo access please contact myself at demographydatabase@gmail.com alongside Dave and M D at the following email - lifecycle@exeter.ac.uk ####
 
 1. SSH into user-name@144.173.19.59
 
