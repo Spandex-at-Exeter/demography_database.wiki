@@ -33,7 +33,9 @@
 
 **Compadrino Protocols**
 
-1. [Ecoregion] (https://github.com/Spandex-at-Exeter/demography_database/wiki/Ecoregion-information)
+1. [Ecoregion](https://github.com/Spandex-at-Exeter/demography_database/wiki/Ecoregion-information)
+2. [Matrix Difficulty]
+3. [Growth Form Raunkier] 
 
 **Ideas**
 
