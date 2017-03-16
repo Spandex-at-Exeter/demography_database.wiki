@@ -35,7 +35,7 @@
 
 1. [Ecoregion](https://github.com/Spandex-at-Exeter/demography_database/wiki/Ecoregion-information)
 2. [Matrix Difficulty]
-3. [Growth Form Raunkier] 
+3. [Growth Form Raunkier](https://github.com/Spandex-at-Exeter/demography_database/wiki/Growth-Form-Raunkiaer)
 
 **Ideas**
 
