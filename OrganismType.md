@@ -25,38 +25,38 @@ Note about the Annual category: Typically plant ecologists also refer to pseudo-
 
 For animals, with the exception of humans, taxonomic class is recorded in both the Descriptors file and the Stacked Matrix file. For humans (Homo sapiens) we record "Homo_sapiens". Again, this information is intended for internal use and reflects how our PDF library is organised on our servers, as well as the tab in the Matrix Stacked file where the matrices are stored.
 
-Possible values include:
+**Possible values include:**
 
-Actinopterygii
-Amphibia
-Anthozoa
-Arachnida
-Ascidiacea
-Aves
-Bivalvia
-Branchiopoda
-Cephalaspidomorphi
-Chondrichthyes
-Chromadorea
-Clitellata
-Demospongiae
-Diplopoda
-Echinoidea
-Eurotatoria
-Gastropoda
-Gymnolaemata
-Malacostraca
-Mammalia
-Maxillopoda
-Merostomata
-Onychophorida
-Ostracoda
-Polychaeta
-Reptilia
-Secernentea
-Spirochaetes
-Homo_sapiens
-Virus
-Bacteria
+* Actinopterygii
+* Amphibia
+* Anthozoa
+* Arachnida
+* Ascidiacea
+* Aves
+* Bivalvia
+* Branchiopoda
+* Cephalaspidomorphi
+* Chondrichthyes
+* Chromadorea
+* Clitellata
+* Demospongiae
+* Diplopoda
+* Echinoidea
+* Eurotatoria
+* Gastropoda
+* Gymnolaemata
+* Malacostraca
+* Mammalia
+* Maxillopoda
+* Merostomata
+* Onychophorida
+* Ostracoda
+* Polychaeta
+* Reptilia
+* Secernentea
+* Spirochaetes
+* Homo_sapiens
+* Virus
+* Bacteria
 
 Contact Owen or Rob if you find something that doesn't fit into these groups.
