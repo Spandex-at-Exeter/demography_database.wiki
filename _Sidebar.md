@@ -36,6 +36,7 @@
 1. [Ecoregion](https://github.com/Spandex-at-Exeter/demography_database/wiki/Ecoregion-information)
 2. [Matrix Difficulty](https://github.com/Spandex-at-Exeter/demography_database/wiki/Matrix-Difficulty)
 3. [Growth Form Raunkier](https://github.com/Spandex-at-Exeter/demography_database/wiki/Growth-Form-Raunkiaer)
+4. [Matrix Composite and Matrix Seasonal] (https://github.com/Spandex-at-Exeter/demography_database/wiki/Matrix-Composite-and-Matrix-Seasonal-Info)
 
 **Ideas**
 
