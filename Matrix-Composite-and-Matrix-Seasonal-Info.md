@@ -1,4 +1,4 @@
-##MatrixComposite#
+## MatrixComposite #
 
 **Indicates the type of matrix population model (See the figure below for more information).**
 
@@ -27,7 +27,7 @@ treatment (pink matrices below) and for those describing the dynamics of unmanip
 Note that mean population matrix models are only calculated from population matrix models that share the
 same treatment (or absence of treatment).
 
-MatrixSeasonal (True/False)
+## MatrixSeasonal (True/False) #
 
 A boolean field that indicates whether the matrix presented was seasonal (true) or not (false). A seasonal matrix can also be created from pooled, mean or individual data and therefore we have separated seasonal from the matrix composition column that it was hosted in previously. 
 
