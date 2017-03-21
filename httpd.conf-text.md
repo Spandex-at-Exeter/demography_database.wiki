@@ -1,5 +1,6 @@
 ## httpd.conf text needs adding ##
 
+```
 # Supplemental configuration
 #
 # Load config files in the "/etc/httpd/conf.d" directory, if any.
@@ -20,3 +21,4 @@ ErrorLog /var/log/httpd/demography-error.log
 RewriteRule ^/phpmyadmin/(.*)$ https://%{HTTP_HOST}/phpmyadmin/$1 [R,L]
 RewriteRule ^/phpMyAdmin/(.*)$ https://%{HTTP_HOST}/phpmyadmin/$1 [R,L]
 </VirtualHost>
+```
