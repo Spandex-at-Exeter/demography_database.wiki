@@ -239,7 +239,7 @@ Note - you will want to delete the original index.html and make sure there are n
 service httpd restart
 ```
 
-##Back-end changes#
+### ***Back-end changes!!!! Please Read*** #
 
 Do not make back-end changes without backing-up the entire database as a CSV or mysql dump first!!!! The csv will need to have the same headings as the original csv from which we first deployed the database (if you do not know what they were, please see the long dictionary in manage.py). User areas will need to be saved or users will need to be notified that they will need to re-authenticate via google. Personalised user areas will be lost. 
 
