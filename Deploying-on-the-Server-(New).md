@@ -195,17 +195,14 @@ os.environ['OAUTHLIB_INSECURE_TRANSPORT'] = '1'
 ``
 cd /var/www/html/demography-database/app
 nano google_auth_class.py
-```
+
 
 Adjust the following line ( REDIRECT_URI = 'http://......):
 ```
 REDIRECT_URI = 'http://demography.exeter.ac.uk/auth/oauth2callback'
 ```
 
-###Setting up the COMPADRE user on the server 
-###
-
-### Accessing server to push new changes (front-end/ html only) - need to be on Exeter Ethernet ###
+###***Accessing server to push new changes (front-end/ html only) - need to be on Exeter Ethernet*** #
 
 1. Open terminal
 2. SSH into server using Exeter Credentials:
