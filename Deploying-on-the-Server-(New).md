@@ -114,7 +114,7 @@ cd mitsuhiko-flask-sqlalchemy-cd9d002/
 python setup.py install
 cd ..
 
-6. Install mod_wsgi on apache
+**6. Install mod_wsgi on apache**
 ```
 sudo yum install httpd mod_wsgi
 ```
@@ -128,9 +128,17 @@ touch demography_database.wsgi
 nano demography_database.wsgi
 ```
 
-To configure the WSGI pass, we'll need to create a new configuration file that defines the WSGI pass. Create and open a file with sudo privileges within the /etc/httpd/conf.d directory. We will call this file demography.conf
+To configure the WSGI pass, we'll need to create a new configuration file that defines the WSGI pass. Copy and paste the example code from [this file](https://github.com/sargentfrancesca/demography_database/wiki/Example-wsgi-file-for-Server) and copy it into the demography_database.wsgi file you created. The `PROJECT_DIR` must match the directory of your project (in this case demography-database). You can use the `pwd` command in the shell to find this. Use `Ctrl + X` and `y` to exit and save your changes.
 
+The wsgi file activates the VirtualEnvironment permanently, so the project can run, whilst keeping its requirements contained.
 
+7. Change the ownership & user group of the folder to `www-data`
+
+        cd ..
+        chown www-data:www-data demography_database
+```
+sudo systemctl start httpd
+```
 
 7. Install OAuth2 - Python package to work with Google Authentication
 
