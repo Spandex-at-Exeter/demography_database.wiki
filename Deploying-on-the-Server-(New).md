@@ -214,6 +214,21 @@ Adjust the following line ( REDIRECT_URI = 'http://......):
 ```
 REDIRECT_URI = 'http://demography.exeter.ac.uk/auth/oauth2callback'
 ```
+### ***Step 8: Migrating the Data into the Database*** #
+
+Now that we know that we are serving the project to the client, we can migrate the data. 
+
+1. Run the MySQL Deployment command.
+
+        cd /var/www/html/demography_database
+        source bin/activate
+        python manage.py deploy
+
+
+    The deploy command will take care of initialising the database, migrating the structure, migrating the meta tables, then finally migrating the compadre & comadre CSVs.
+
+After this, when you navigate to the web address, the website should render.  If you are still getting a **500 Server Error**, check your error logs, and ensure that the database details align with config.py.
+
 
 ### ***Accessing server to push new changes (front-end/ html only) - need to be on Exeter Ethernet*** #
 
@@ -252,23 +267,8 @@ Note - you will want to delete the original index.html and make sure there are n
 service httpd restart
 ```
 
-### ***Step 8: Migrating the Data into the Database*** #
-
-Now that we know that we are serving the project to the client, we can migrate the data. 
-
-1. Run the MySQL Deployment command.
-
-        cd /var/www/html/demography_database
-        source bin/activate
-        python manage.py deploy
-
-
-    The deploy command will take care of initialising the database, migrating the structure, migrating the meta tables, then finally migrating the compadre & comadre CSVs.
-
-After this, when you navigate to the web address, the website should render.  If you are still getting a **500 Server Error**, check your error logs, and ensure that the database details align with config.py.
-
 ### ***Back-end changes!!!! Please Read*** #
 
 Do not make back-end changes without backing-up the entire database as a CSV or mysql dump first!!!! The csv will need to have the same headings as the original csv from which we first deployed the database (if you do not know what they were, please see the long dictionary in manage.py). User areas will need to be saved or users will need to be notified that they will need to re-authenticate via google. Personalised user areas will be lost. 
 
-Note - if changes have been made to both the back-end and front-end you will need to re-deploy the database using the python manage.py deploy command and following some of the set-up instructions from initial deploy above.
+Note - if changes have been made to both the back-end and front-end you will need to re-deploy the database using the python manage.py deploy command (step 8) and following some of the set-up instructions from initial deploy above.
