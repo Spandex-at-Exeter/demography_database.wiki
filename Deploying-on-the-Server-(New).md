@@ -202,7 +202,7 @@ Adjust the following line ( REDIRECT_URI = 'http://......):
 REDIRECT_URI = 'http://demography.exeter.ac.uk/auth/oauth2callback'
 ```
 
-###***Accessing server to push new changes (front-end/ html only) - need to be on Exeter Ethernet*** #
+### ***Accessing server to push new changes (front-end/ html only) - need to be on Exeter Ethernet*** #
 
 1. Open terminal
 2. SSH into server using Exeter Credentials:
