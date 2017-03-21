@@ -5,7 +5,6 @@
 * [Resources](https://github.com/sargentfrancesca/demography_database/wiki/Resources)
 * [Server Initial Deployment Instructions (new)](https://github.com/Spandex-at-Exeter/demography_database/wiki/Deploying-on-the-Server-(New))
 * [Server Re-Deployment of Database or Updating Website](https://github.com/Spandex-at-Exeter/demography_database/wiki/Re-deployment-of-entire-database-after-front-end-and-back-end-changes)
-* [Server Initial Deployment Instructions (old)](https://github.com/Spandex-at-Exeter/demography_database/wiki/Deploying-on-a-Server-(Old))
 * [Troubleshooting errors](https://github.com/sargentfrancesca/demography_database/wiki/I-got-an-error,-help!)
 
 **The database**
