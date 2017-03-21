@@ -6,7 +6,11 @@ https://www.futurehosting.com/blog/what-is-the-difference-between-centos-and-ubu
 
 ### Original Deployment of Server ###
 
+**Step 1: Set up Github SSH**
+
 Setting up github SSH Keys on Remote Server and Git pull into a temporary folder on server and then move across into the demography-database directory set-up later on. The reason for not git-pulling straight into the main directory and deploying is because our local development servers have slightly different config and there are a few hurdles to cross to get everything working well on centOS7 instead of our local environments.
+
+FYI - https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
 
 1. Set up SSH keys
 2. Create a directory called temp on remote server 
@@ -16,7 +20,22 @@ cd /var/www/
 mkdir temp
 ```
 
-Now all the local website data is on the server ready to be used in deployment. Please follow the steps below. 
+3. Git clone database into temp 
+```
+cd /var/www/temp
+git clone git@github.com:Spandex-at-Exeter/demography_database.git
+```
+
+FYI - If one of the CDO's or yourself pushes a change to the database you will need to git pull to update the exeter server and then copy across the files that have changes into demography-database (/var/www/html/demography-database). For example, if a change has been applied to models.py you could do the following:
+
+```
+cd /var/www/temp
+git pull
+cp /var/www/temp/demography_database/app/models.py /var/www/html/demography-database/app
+```
+Note - you will want to delete the original models.py and make sure there are not two copies
+
+**Now all the local website data is on the server ready to be used in deployment. Please follow the steps below.** 
 
 These are instructions for deploying on a server, and includes general web deployment tasks.
 
@@ -49,7 +68,6 @@ yum install php php-mysql
 ```
 yum search php-
 ```
-
 
 2. PHPMyAdmin. We have found PHPMyAdmin particularly valuable for database tasks. Digital Ocean again provides instructions for this:
 
@@ -98,8 +116,21 @@ cd ..
 
 6. Install mod_wsgi on apache
 ```
-?
+sudo yum install httpd mod_wsgi
 ```
+
+Now we can configure Apache as a front end. Client connections that it receives will be translated into the WSGI format that the flask application expects using the mod_wsgi module. 
+
+Create a wsgi file in the root directory /var/www/html/demography-database
+
+```
+touch demography_database.wsgi
+nano demography_database.wsgi
+```
+
+To configure the WSGI pass, we'll need to create a new configuration file that defines the WSGI pass. Create and open a file with sudo privileges within the /etc/httpd/conf.d directory. We will call this file demography.conf
+
+
 
 7. Install OAuth2 - Python package to work with Google Authentication
 
