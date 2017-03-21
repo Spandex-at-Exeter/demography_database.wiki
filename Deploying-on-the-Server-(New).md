@@ -26,19 +26,12 @@ cd /var/www/temp
 git clone git@github.com:Spandex-at-Exeter/demography_database.git
 ```
 
-FYI - If one of the CDO's or yourself pushes a change to the database you will need to git pull to update the exeter server and then copy across the files that have changes into demography-database (/var/www/html/demography-database). For example, if a change has been applied to models.py you could do the following:
-
-```
-cd /var/www/temp
-git pull
-cp /var/www/temp/demography_database/app/models.py /var/www/html/demography-database/app
-```
-Note - you will want to delete the original models.py and make sure there are not two copies
+FYI - If one of the CDO's or yourself pushes a change to the database you will need to git pull to update the exeter server and then copy across the files that have changes into demography-database (/var/www/html/demography-database), for more information, please see at the bottom of this page. 
 
 Now all the local website data is on the server ready to be used in deployment. Please follow the steps below.** 
 These are instructions for deploying on a server, and includes general web deployment tasks.
 
-**Step 2: Install a LAMP Stack and PHPmyAdmin** 
+### ***Step 2: Install a LAMP Stack and PHPmyAdmin*** # 
 
 1. The LAMP stack. Digital Ocean provides fantastic instructions for this:
 
@@ -97,7 +90,7 @@ yum install --upgrade virtualenv
 yum groupinstall "development tools"
 ```
 
-**Step 3: Create a Virtual Environment for the project named demography-database**
+### ***Step 3: Create a Virtual Environment for the project named demography-database*** #
  
 Create a VirtualEnvironment for the project (here it is named demography-database), activate it, then use PIP to recursively install the requirements.
 
@@ -107,7 +100,7 @@ source demography-database/bin/activate
 pip install -r requirements.txt
 ```
 
-**Step 4: Install the Dev version of Flask SQL-Alchemy, and return to the project root.**
+### ***Step 4: Install the Dev version of Flask SQL-Alchemy, and return to the project root.*** #
 
 ```
 cd mitsuhiko-flask-sqlalchemy-cd9d002/
@@ -115,7 +108,7 @@ python setup.py install
 cd ..
 ```
 
-**Step 5: Install mod_wsgi on apache**
+### ***Step 5: Install mod_wsgi on apache*** #
 
 Now we can configure WSGI and Apache as a front end. Client connections that it receives will be translated into the WSGI format that the flask application expects using the mod_wsgi module. 
 
@@ -163,7 +156,7 @@ systemctl start httpd
 service httpd restart
 ```
 
-**Step 6: Install OAuth2 on http - Python package to work with Google Authentication**
+### ***Step 6: Install OAuth2 on http - Python package to work with Google Authentication*** #
 
 1. We have already setup google authentication using an API by following these [steps](https://support.google.com/cloud/answer/6158849?hl=en) to implement google authentication you will need to copy the contents of this google [file](https://github.com/Spandex-at-Exeter/demography_database/wiki/Example-google-auth-file-for-server) into the flask main app, you will need to get the client ID and keys off one of the CDO's or setup your own google project using the following [guide](https://support.google.com/cloud/answer/6158849?hl=en).
 
@@ -212,7 +205,7 @@ REDIRECT_URI = 'http://demography.exeter.ac.uk/auth/oauth2callback'
 ###Setting up the COMPADRE user on the server 
 ###
 
-### Accessing server to push new changes - need to be on Exeter Ethernet ###
+### Accessing server to push new changes (front-end/ html only) - need to be on Exeter Ethernet ###
 
 1. Open terminal
 2. SSH into server using Exeter Credentials:
@@ -230,3 +223,27 @@ cd /var/www/html/demography-database
 ```
 source demography-database/bin/activate
 ```
+
+5. Check if there are any changes on github and take a note of files with changes
+6. Git pull into temp file and copy changes across into demography-database, for example:
+
+If a change has been applied to the home page index.html you could do the following:
+
+```
+cd /var/www/temp
+git pull
+cp /var/www/temp/demography_database/app/templates/index.html /var/www/html/demography-database/app/templates
+```
+Note - you will want to delete the original index.html and make sure there are not two copies
+
+
+7. After all changes have been copied across - restart apache
+```
+service httpd restart
+```
+
+##Back-end changes#
+
+Do not make back-end changes without backing-up the entire database as a CSV or mysql dump first!!!! The csv will need to have the same headings as the original csv from which we first deployed the database (if you do not know what they were, please see the long dictionary in manage.py). User areas will need to be saved or users will need to be notified that they will need to re-authenticate via google. Personalised user areas will be lost. 
+
+Note - if changes have been made to both the back-end and front-end you will need to re-deploy the database using the python manage.py deploy command and following some of the set-up instructions from initial deploy above.
