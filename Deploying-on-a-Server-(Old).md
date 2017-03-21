@@ -86,7 +86,7 @@ The GitHub repository for the project is available [here](https://github.com/sar
 
     And copy and paste the example code from [this file](https://github.com/sargentfrancesca/demography_database/wiki/Example-wsgi-file-for-Server). The `PROJECT_DIR` must match the directory of your project. You can use the `pwd` command in the shell to find this. Use `Ctrl + X` and `y` to exit and save your changes.
 
-    The wsgi file activates the VirtualEnvironment permanently, so the project can run, whilst keeping its requirements contained.
+The wsgi file activates the VirtualEnvironment permanently, so the project can run, whilst keeping its requirements contained.
 
 7. Change the ownership & user group of the folder to `www-data`
 
