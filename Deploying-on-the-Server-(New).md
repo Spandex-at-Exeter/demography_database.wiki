@@ -90,7 +90,20 @@ yum install --upgrade virtualenv
 yum groupinstall "development tools"
 ```
 
-### ***Step 3: Create a Virtual Environment for the project named demography-database*** #
+### ***Step 3: Create a `config.py` file in the root (demography-database) of the project, and use nano to edit it*** # 
+
+```
+        touch config.py
+        nano config.py
+```
+   
+then copy + paste the codeblock from [here](https://github.com/sargentfrancesca/demography_database/wiki/Example-config.py-file), being sure to change the `SQLALCHEMY_DATABASE_URI` in `DevelopmentConfig(Config)` to match your MySQL credentials. We use the demog_compadre user as opposed to root for security.To get more information on the config file please contact the CDO (currently Simon at Sheffield and Danny at Exeter).
+        
+        'mysql://demog_compadre:mysql_password@localhost/demog_compadre'
+
+    press `Ctrl + X` to exit and type `y` to save.
+
+### ***Step 4: Create a Virtual Environment for the project named demography-database*** #
  
 Create a VirtualEnvironment for the project (here it is named demography-database), activate it, then use PIP to recursively install the requirements.
 
@@ -100,7 +113,7 @@ source demography-database/bin/activate
 pip install -r requirements.txt
 ```
 
-### ***Step 4: Install the Dev version of Flask SQL-Alchemy, and return to the project root.*** #
+### ***Step 5: Install the Dev version of Flask SQL-Alchemy, and return to the project root.*** #
 
 ```
 cd mitsuhiko-flask-sqlalchemy-cd9d002/
@@ -108,7 +121,7 @@ python setup.py install
 cd ..
 ```
 
-### ***Step 5: Install mod_wsgi on apache*** #
+### ***Step 6: Install mod_wsgi on apache*** #
 
 Now we can configure WSGI and Apache as a front end. Client connections that it receives will be translated into the WSGI format that the flask application expects using the mod_wsgi module. 
 
@@ -156,7 +169,7 @@ systemctl start httpd
 service httpd restart
 ```
 
-### ***Step 6: Install OAuth2 on http - Python package to work with Google Authentication*** #
+### ***Step 7: Install OAuth2 on http - Python package to work with Google Authentication*** #
 
 1. We have already setup google authentication using an API by following these [steps](https://support.google.com/cloud/answer/6158849?hl=en) to implement google authentication you will need to copy the contents of this google [file](https://github.com/Spandex-at-Exeter/demography_database/wiki/Example-google-auth-file-for-server) into the flask main app, you will need to get the client ID and keys off one of the CDO's or setup your own google project using the following [guide](https://support.google.com/cloud/answer/6158849?hl=en).
 
@@ -238,6 +251,21 @@ Note - you will want to delete the original index.html and make sure there are n
 ```
 service httpd restart
 ```
+
+### ***Step 8: Migrating the Data into the Database*** #
+
+Now that we know that we are serving the project to the client, we can migrate the data. 
+
+1. Run the MySQL Deployment command.
+
+        cd /var/www/html/demography_database
+        source bin/activate
+        python manage.py deploy
+
+
+    The deploy command will take care of initialising the database, migrating the structure, migrating the meta tables, then finally migrating the compadre & comadre CSVs.
+
+After this, when you navigate to the web address, the website should render.  If you are still getting a **500 Server Error**, check your error logs, and ensure that the database details align with config.py.
 
 ### ***Back-end changes!!!! Please Read*** #
 
