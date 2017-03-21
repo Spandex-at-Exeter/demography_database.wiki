@@ -6,7 +6,7 @@ https://www.futurehosting.com/blog/what-is-the-difference-between-centos-and-ubu
 
 ### Original Deployment of Server ###
 
-***Step 1: Set up Github SSH***
+### ***Step 1: Set up Github SSH*** #
 
 Setting up github SSH Keys on Remote Server and Git pull into a temporary folder on server and then move across into the demography-database directory set-up later on. The reason for not git-pulling straight into the main directory and deploying is because our local development servers have slightly different config and there are a few hurdles to cross to get everything working well on centOS7 instead of our local environments.
 
