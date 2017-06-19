@@ -121,6 +121,7 @@ cd demography_database
 virtualenv venv
 source venv/bin/activate
 pip install -r requirements/common.txt
+pip install -r requirements.txt
 ```
 
 ## Installing flask-SQLAlchemy development version
