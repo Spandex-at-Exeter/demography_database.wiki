@@ -18,13 +18,13 @@ As this is not the initial deployment, we need to move the bits we need into the
 ```
 cd /var/www/temp/
 sudo mkdir <ddmmYYYY>
-cp /var/www/html/demography-database/ /var/www/temp/<ddmmYYYY>
+cp -r /var/www/html/demography-database/ /var/www/temp/<ddmmYYYY>
 ```
 This makes a copy of the server as it currently is, in case the update doesn't do well on the server and you want to revert changes. This means we can copy most of the new stuff from Git and then pull anything from this temporary copy into the html/demography-database to get things working.
 
 1. Copy the main app folder:
 ```
-cp /var/www/temp/demography_database/app/ /var/www/html/demography-database/app/
+cp -r /var/www/temp/demography_database/app/ /var/www/html/demography-database/app/
 ```
 
 2. Copy the google auth stuff back onto server:
