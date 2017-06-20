@@ -14,8 +14,29 @@ As this is not the initial deployment, we need to move the bits we need into the
 
 3. Copy non-config updated files from /var/www/temp/demography_database across into /var/www/html/demography-database (be careful that you don't copy config files across, configuration is different between local set-up and server set-up - check differences and add bits you need using a text editor for example nano) 
 
+
 ```
-????
+cd /var/www/temp/
+sudo mkdir <ddmmYYYY>
+cp /var/www/html/demography-database/ /var/www/temp/<ddmmYYYY>
+```
+This makes a copy of the server as it currently is, in case the update doesn't do well on the server and you want to revert changes. This means we can copy most of the new stuff from Git and then pull anything from this temporary copy into the html/demography-database to get things working.
+
+1. Copy the main app folder:
+```
+cp /var/www/temp/demography_database/app/ /var/www/html/demography-database/app/
+```
+
+2. Copy the google auth stuff back onto server:
+```
+cp /var/www/temp/<ddmmYYY>/demography-database/app/google_auth_class.py /var/www/html/demography-database/app/
+cp /var/www/temp/<ddmmYYY>/demography-database/app/auth/views.py /var/www/html/demography-database/app/auth/
+```
+
+3. Copy the config file back onto server:
+```
+cp /var/www/temp/<ddmmYYYY>/demography-database/config.py /var/www/html/demography-database/
+cp /var/www/temp/<ddmmYYYY>/demography-database/demography-database.wsgi /var/www/html/demography-database/
 ```
 
 If all of your changes are purely front-end (follow step 4 only). If changes are back-end and front-end skip step 4 and continue below:
