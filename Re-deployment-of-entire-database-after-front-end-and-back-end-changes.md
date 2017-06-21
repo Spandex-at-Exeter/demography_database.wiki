@@ -22,15 +22,20 @@ cp -r /var/www/html/demography-database/ /var/www/temp/<ddmmYYYY>
 ```
 This makes a copy of the server as it currently is, in case the update doesn't do well on the server and you want to revert changes. This means we can copy most of the new stuff from Git and then pull anything from this temporary copy into the html/demography-database to get things working.
 
-1. Copy the main app folder:
+1. Copy the main app folder (first remove existing folder as centOS doesn't like to overwrite stuff):
 ```
+cd /var/www/html/demography-database
+rm -rf app/
 sudo cp -rf /var/www/temp/demography_database/app/ /var/www/html/demography-database/app/
 ```
 
 2. Copy the google auth stuff back onto server:
 ```
+cd app
+rm -r google_auth_class.py
 cp /var/www/temp/<ddmmYYY>/demography-database/app/google_auth_class.py /var/www/html/demography-database/app/
-cp /var/www/temp/<ddmmYYY>/demography-database/app/auth/views.py /var/www/html/demography-database/app/auth/
+rm -r auth/
+cp /var/www/temp/<ddmmYYY>/demography-database/app/auth/ /var/www/html/demography-database/app/
 ```
 
 3. Copy the config file back onto server:
