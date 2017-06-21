@@ -45,7 +45,7 @@ If all of your changes are purely front-end (follow step 4 only). If changes are
  
 ```
 service httpd restart
-apachetl restart
+sudo apachectl restart
 ```
 
 5. First we need to drop the current database (note this can take 30 minutes to several hours):
