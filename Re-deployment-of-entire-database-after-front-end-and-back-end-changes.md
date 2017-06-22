@@ -22,11 +22,13 @@ cp -r /var/www/html/demography-database/ /var/www/temp/<ddmmYYYY>
 ```
 This makes a copy of the server as it currently is, in case the update doesn't do well on the server and you want to revert changes. This means we can copy most of the new stuff from Git and then pull anything from this temporary copy into the html/demography-database to get things working.
 
-1. Copy the main app folder (first remove existing folder as centOS doesn't like to overwrite stuff):
+1. Copy the main app folder and manage.py file (first remove existing folder as centOS doesn't like to overwrite stuff):
 ```
 cd /var/www/html/demography-database
 rm -rf app/
-sudo cp -rf /var/www/temp/demography_database/app/ /var/www/html/demography-database/app/
+cp -rf /var/www/temp/demography_database/app/ /var/www/html/demography-database/app/
+rm -r manage.py
+cp /var/www/temp/demography_database/app/manage.py /var/www/html/demography-database/app/
 ```
 
 2. Copy the google auth stuff back onto server:
@@ -38,10 +40,16 @@ rm -r auth/
 cp /var/www/temp/<ddmmYYY>/demography-database/app/auth/ /var/www/html/demography-database/app/
 ```
 
-3. Copy the config file back onto server:
+3. Copy the config file back onto server (if you deleted them, if just app folder no need to do this stage):
 ```
 cp /var/www/temp/<ddmmYYYY>/demography-database/config.py /var/www/html/demography-database/
 cp /var/www/temp/<ddmmYYYY>/demography-database/demography-database.wsgi /var/www/html/demography-database/
+```
+
+3b. Copy any new requirements across 
+```
+rm -r /var/www/html/demography-database/requirements.txt
+cp /var/www/temp/demography_database/requirements.txt /var/www/html/demography-database/
 ```
 
 If all of your changes are purely front-end (follow step 4 only). If changes are back-end and front-end skip step 4 and continue below:
