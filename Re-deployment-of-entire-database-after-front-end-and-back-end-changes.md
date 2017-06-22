@@ -89,5 +89,5 @@ python manage.py deploy
 
 8. After deployment has completed - re-start apache 
 ```
-apachetl restart
+apachectl restart
 ```
