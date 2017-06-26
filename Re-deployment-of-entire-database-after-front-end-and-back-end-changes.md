@@ -28,7 +28,7 @@ cd /var/www/html/demography-database
 rm -rf app/
 cp -rf /var/www/temp/demography_database/app/ /var/www/html/demography-database/app/
 rm -r manage.py
-cp /var/www/temp/demography_database/app/manage.py /var/www/html/demography-database/app/
+cp /var/www/temp/demography_database/manage.py /var/www/html/demography-database/
 ```
 
 2. Copy the google auth stuff back onto server:
