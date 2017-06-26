@@ -78,9 +78,10 @@ rm -r migrations/
 ```
 source demography-database/bin/activate
 ```
- 2. Check all requirements are installed
+ 2. Check all requirements are installed, numpy almost always needs re-installing
 ```
 pip install -r requirements/common.txt
+sudo pip install numpy python-dateutil pytz pyparsing six --force-reinstall --upgrade
 ```
  3. Re-initalise flask
 ```
