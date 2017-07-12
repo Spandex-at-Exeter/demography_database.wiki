@@ -11,3 +11,4 @@ Then when you created the database you might not have set the database collation
 
 
 ***
+
