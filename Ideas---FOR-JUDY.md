@@ -1,5 +1,6 @@
 ### 
 * fix the wordpress scraping formatting so it looks nice and put back on the blog page 
+* implement google or twitter authenticated login for security reasons whilst avoiding concurrency bugs 
 * user functionality: save past searches, favourites, new data/alerts, report issues
 * user functionality: download subset of database only 
 * admin functionality: add a new trait to all species (species model), for example, invasive status, seed mass
