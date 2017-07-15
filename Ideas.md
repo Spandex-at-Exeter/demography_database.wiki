@@ -7,3 +7,4 @@
 * admin functionality: add a new field to the population model
 * admin functionality: download database as csv and auto convert to R object 
 * user functionality: other languages available 
+* aesthetics: click through phylogenetic/ tree of life
