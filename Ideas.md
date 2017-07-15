@@ -6,3 +6,4 @@
 * admin functionality: add a new trait to all species (species model), for example, invasive status, seed mass
 * admin functionality: add a new field to the population model
 * admin functionality: download database as csv and auto convert to R object 
+* user functionality: other languages available 
