@@ -37,8 +37,8 @@ Does the Species I want to work on exist in the database?
 * Yes -> Go to step 2.
 * No -> Add a new species by following [this link](http://demography-portal.ex.ac.uk/data-manage/species/new/0/) now proceed to step 2.
 
-Does the Publication I want to work on exist in the database?
-2. To check, [follow this link](http://demography-portal.ex.ac.uk/publications-table/) to check publication table
+2. Does the Publication I want to work on exist in the database?
+To check, [follow this link](http://demography-portal.ex.ac.uk/publications-table/) to check publication table
 * Yes -> Click on publication title to go to the publication page (to start with all titles are currently unknown but click this link either way) Go to step 3.
 * No -> Add a new publication by following [this link](http://demography-portal.ex.ac.uk/data-manage/publication/new/0) now proceed to step 3.
 
