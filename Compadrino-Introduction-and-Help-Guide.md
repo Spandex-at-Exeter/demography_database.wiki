@@ -22,7 +22,7 @@ Please see below for a suggested workflow, which should help you to learn the we
 
 ### IF IN TROUBLE - whilst editing
 
-if you manage to see the internal server error screen that I despise, than please complete this google document for editing errors....please write down the time, compadrino name, what field you were editing, what you clicked to make the screen change. If you believe you entered a comma (,) in a matrix field, some text in a date field, or just did something silly and you know it was a mistake. Please click the link below. This link will remove the last edit in the database. If you are deciding to do this step, please be aware of other compadrinos editing around you. 
+if you manage to see the internal server error screen that I despise, than please complete this [google document](https://docs.google.com/spreadsheets/d/1BbmvKudN3074eCez8ZnSDA6oL_6oX-lxu6CUXCZ3Mgs/edit?usp=sharing) for editing errors....please write down the time, compadrino name, what field you were editing, what you clicked to make the screen change. If you believe you entered a comma (,) in a matrix field, some text in a date field, or just did something silly and you know it was a mistake. Please click the link below. This link will remove the last edit in the database. If you are deciding to do this step, please be aware of other compadrinos editing around you. 
 
 [I'm an idiot link. Click me with extreme caution. ](http://demography-portal.ex.ac.uk/data-manage/591514wdjfgw43qrt34r4w5r274rrollback)
 
