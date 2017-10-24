@@ -3,7 +3,7 @@
 
 ### Step 1. - Explore the site 
 
-Please visit the site, check out the pages and find your way around[here.](http://demography-portal.ex.ac.uk/)
+Please visit the site, check out the pages and find your way around [here.](http://demography-portal.ex.ac.uk/)
 
 ### Step 2. - Registration 
 
