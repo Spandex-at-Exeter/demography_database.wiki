@@ -16,13 +16,19 @@ You will receive an email from demography database admin. You will need to click
 
 ### Step 3. - Email Danny as stated above and give an Administrator some time to convert you from User to Compadrino to allow edits
 
-### Step 4. - Begin editing. Please see below for a suggested workflow, which should help you to learn the website ynamics.
+### Step 4. - Begin editing. 
 
-### IF IN TROUBLE - whilst editing, if you manage to see the internal server error screen that I despise, than please complete this google document for editing errors....please write down the time, compadrino name, what field you were editing, what you clicked to make the screen change. If you believe you entered a comma (,) in a matrix field, some text in a date field, or just did something silly and you know it was a mistake. Please click the link below. This link will remove the last edit in the database. If you are deciding to do this step, please be aware of other compadrinos editing around you. 
+Please see below for a suggested workflow, which should help you to learn the website ynamics.
+
+### IF IN TROUBLE - whilst editing
+
+if you manage to see the internal server error screen that I despise, than please complete this google document for editing errors....please write down the time, compadrino name, what field you were editing, what you clicked to make the screen change. If you believe you entered a comma (,) in a matrix field, some text in a date field, or just did something silly and you know it was a mistake. Please click the link below. This link will remove the last edit in the database. If you are deciding to do this step, please be aware of other compadrinos editing around you. 
 
 [I'm an idiot link. Click me with extreme caution. ](http://demography-portal.ex.ac.uk/data-manage/591514wdjfgw43qrt34r4w5r274rrollback)
 
-###IF TROUBLE ARISES - whilst not editing and just clicking buttons or moving between pages, than please complete this google document for non-editorial errors. Please write down the time, compadrino name, what you were doing (what page you went from/to), what button you clicked etc. This will help me figure out the issue. You should be able to press backspace and return to the previous page. This will not have fixed the link but I'll be aware of it.
+###IF TROUBLE ARISES - whilst not editing and just clicking buttons or moving between pages
+
+than please complete this google document for non-editorial errors. Please write down the time, compadrino name, what you were doing (what page you went from/to), what button you clicked etc. This will help me figure out the issue. You should be able to press backspace and return to the previous page. This will not have fixed the link but I'll be aware of it.
 
 ## Suggested Workflow 
 
