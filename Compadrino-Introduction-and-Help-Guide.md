@@ -26,7 +26,7 @@ if you manage to see the internal server error screen that I despise, than pleas
 
 [I'm an idiot link. Click me with extreme caution. ](http://demography-portal.ex.ac.uk/data-manage/591514wdjfgw43qrt34r4w5r274rrollback)
 
-###IF TROUBLE ARISES - whilst not editing and just clicking buttons or moving between pages
+###IF TROUBLE ARISES - whilst not editing and just clicking buttons or moving between pages, logging in etc. [Complete this google doc](https://docs.google.com/spreadsheets/d/1pn0mOg9LCOO-FSWu1vH3CyHGDKsTzMX85hewu3hSvUs/edit#gid=0)
 
 than please complete this google document for non-editorial errors. Please write down the time, compadrino name, what you were doing (what page you went from/to), what button you clicked etc. This will help me figure out the issue. You should be able to press backspace and return to the previous page. This will not have fixed the link but I'll be aware of it.
 
