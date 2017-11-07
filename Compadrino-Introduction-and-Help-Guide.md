@@ -24,6 +24,8 @@ Please see below for a suggested workflow, which should help you to learn the we
 
 if you manage to see the internal server error screen that I despise, than please complete this [google document](https://docs.google.com/spreadsheets/d/1BbmvKudN3074eCez8ZnSDA6oL_6oX-lxu6CUXCZ3Mgs/edit?usp=sharing) for editing errors....please write down the time, compadrino name, what field you were editing, what you clicked to make the screen change. If you believe you entered a comma (,) in a matrix field, some text in a date field, or just did something silly and you know it was a mistake. Please click the link below. This link will remove the last edit in the database. If you are deciding to do this step, please be aware of other compadrinos editing around you. 
 
+If this is your first time reading this WIKI. Please do not click this link to see what it does, it will revert the last step of the database.
+
 [I'm an idiot link. Click me with extreme caution. ](http://demography-portal.ex.ac.uk/data-manage/591514wdjfgw43qrt34r4w5r274rrollback)
 
 ###IF TROUBLE ARISES - whilst not editing and just clicking buttons or moving between pages, logging in etc. [Complete this google doc](https://docs.google.com/spreadsheets/d/1pn0mOg9LCOO-FSWu1vH3CyHGDKsTzMX85hewu3hSvUs/edit#gid=0)
@@ -66,6 +68,8 @@ To check, [follow this link](http://demography-portal.ex.ac.uk/publications-tabl
 * Yes -> Hurrah, move onto your next set of data and go back to step 1. 
 * No -> Update status -> Compadrino Actions: Update status (see screenshot below). Please update the number of times checked as you go along. If there is a no. 1 in the box, please change to 2. If you didn't check over the data during your edits, please check them now...... Well done, you have completed your first set of data entry. You can now have tea and cake. Yippee. 
 
+Now I want to apologise in advance, the database is being rather temperamental at the moment. Please have some patience. Come back to it, if needs be. Otherwise, just refresh the page you are working on and try again. Please report all errors in the google docs and hopefully things will be resolved as quickly as possible. I am currently doing my PhD and do not currently have much time to commit to the database but I am hoping to commit some of time on Sundays until the new year. If there is anything urgent mid-week, then please email me at dlb50@cam.ac.uk.
 
+All the best
 
-  
+Danny 
