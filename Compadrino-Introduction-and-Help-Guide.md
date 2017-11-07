@@ -68,7 +68,7 @@ To check, [follow this link](http://demography-portal.ex.ac.uk/publications-tabl
 * Yes -> Hurrah, move onto your next set of data and go back to step 1. 
 * No -> Update status -> Compadrino Actions: Update status (see screenshot below). Please update the number of times checked as you go along. If there is a no. 1 in the box, please change to 2. If you didn't check over the data during your edits, please check them now...... Well done, you have completed your first set of data entry. You can now have tea and cake. Yippee. 
 
-Now I want to apologise in advance, the database is being rather temperamental at the moment. Please have some patience. Come back to it, if needs be. Otherwise, just refresh the page you are working on and try again. Please report all errors in the google docs and hopefully things will be resolved as quickly as possible. I am currently doing my PhD and do not currently have much time to commit to the database but I am hoping to commit some of time on Sundays until the new year. If there is anything urgent mid-week, then please email me at dlb50@cam.ac.uk.
+Now I want to apologise in advance, the database is being rather temperamental at the moment. Please have some patience. Come back to it, if needs be. Otherwise, just refresh the page you are working on and try again. Please report all errors in the google docs and hopefully things will be resolved as quickly as possible. I am currently doing my PhD and do not currently have much time to commit to the database but I am hoping to commit some of my time on Sundays until the new year. If there is anything urgent mid-week, then please email me at dlb50@cam.ac.uk.
 
 All the best
 
